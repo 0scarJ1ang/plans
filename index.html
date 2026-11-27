@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="app-build" content="1115-0616-468f33">
+<meta name="app-build" content="1127-0937-36c2d3">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>PhD Plans and Thinking</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -173,8 +173,16 @@ form.edit label{display:grid;gap:3px;font-size:12.5px;color:var(--muted)}
 .td.done .td-t{color:var(--muted)}
 button.td-t{border:0;background:none;padding:2px 4px;margin-left:-4px;text-align:left;color:inherit;font:inherit;font-size:14px;cursor:text;border-radius:5px}
 button.td-t:hover{background:var(--sunk)}
-.td-edit{flex:1 1 220px;min-width:0;display:flex}
+/* editing a line: a text area that wraps and grows, as wide as the row (next to the checkbox); badges and actions move below */
+.td-edit{flex:1 1 calc(100% - 26px);min-width:0;display:flex}
 .td-edit .field{padding:4px 8px;font-size:14px}
+.td-edit textarea.field{display:block;min-height:0;line-height:1.5;resize:none;overflow:hidden}
+/* while editing, the checkbox stays by the first line, and the badges and actions below line up with the text */
+.td:has(>.td-edit){position:relative;padding-left:26px}
+.td:has(>.td-edit)>input[type=checkbox]{position:absolute;left:0;top:13px}
+.td:has(>.td-edit)>.td-edit{flex-basis:100%}
+.td.focus:has(>.td-edit){padding-left:34px}
+.td.focus:has(>.td-edit)>input[type=checkbox]{left:8px}
 .pen{border:0;background:none;color:var(--muted);font-size:15px;line-height:1;padding:5px 6px;border-radius:6px;cursor:pointer;flex:none}
 .pen:hover,.pen:focus-visible{background:var(--sunk);color:var(--ink)}
 @media (hover:hover){.it-row .pen{opacity:0}.it-row:hover .pen,.it-row:focus-within .pen{opacity:1}}
@@ -903,7 +911,7 @@ function todoLine(t,ctx,o={}){
   const inW=!o.noWeek&&!t.del&&inWeek(t.id,wk);const foc=o.focus&&isFocus(wk,t.id);
   return `<div class="td${t.done?' done':''}${foc?' focus':''}"${o.find?' data-find':''}>
     <input type="checkbox" id="${cid}" data-act="done" data-id="${esc(t.id)}"${t.done?' checked':''} aria-label="完成：${esc(t.t)}">
-    ${T.editTodo===ctx+':'+t.id?`<form class="td-edit" data-form="todo-edit"><input class="field" id="te-${ctx}-${t.id}" name="t" value="${esc(t.t)}" aria-label="修改 To-Do" data-edit="todo" data-key="${ctx}:${esc(t.id)}" data-id="${esc(t.id)}" autocomplete="off"></form>`
+    ${T.editTodo===ctx+':'+t.id?`<form class="td-edit" data-form="todo-edit"><textarea class="field" rows="1" id="te-${ctx}-${t.id}" name="t" aria-label="修改 To-Do" data-edit="todo" data-key="${ctx}:${esc(t.id)}" data-id="${esc(t.id)}" autocomplete="off">${esc(t.t)}</textarea></form>`
       :`<button type="button" class="td-t" data-act="todo-edit" data-id="${esc(t.id)}" data-v="${ctx}" title="点击修改"><span class="tx">${md(t.t)}</span>${t.del?' <span class="tag">已删除</span>':''}</button>`}
     ${o.chip&&it?itemChip(it):''}${dueBadge(t)}${inW?wkBtn(t,wk):''}${foc?focBtn(t.id,wk,true):''}${o.focus?'':focTag(t.id)}
     <span class="act">${o.focus&&!foc&&!t.done?focBtn(t.id,wk,false):''}${ddl}${o.noWeek||t.del||inW||t.done?'':wkBtn(t,wk)}${o.remove?`<button class="x" type="button" data-act="wk-remove" data-id="${esc(t.id)}" data-v="${o.wk}" aria-label="移出这周计划" title="移出这周">−</button>`:''}${t.done||t.del?'':`<button type="button" class="wkb" data-act="to-weekly" data-id="${esc(t.id)}" title="改成每周任务">↻每周</button>`}${o.noDel||t.del?'':`<button class="x" type="button" data-act="todo-del" data-id="${esc(t.id)}" aria-label="删除 To-Do：${esc(t.t)}">×</button>`}</span><button class="more" type="button" data-act="more" aria-label="更多操作">⋯</button>
@@ -931,7 +939,7 @@ function weeklyLine(it,w,ctx,o={}){const wk=o.wk||CUR_WK;const on=recOn(wk,w.id)
   const acts=`${o.focus&&!foc&&!on?focBtn(w.id,wk,false):''}${on||sk?'':`<button type="button" class="wkb" data-act="wkly-skip" data-id="${esc(w.id)}" data-v="${wk}" title="只是这周不做，之前和之后的周照常出现">这周跳过</button>`}${w.gone?'':`<button type="button" class="wkb" data-act="to-once" data-id="${esc(w.id)}" data-item="${esc(iid)}" title="改成一次性 To-Do（放进本周）">改为一次</button>`}${o.noDel||w.gone?'':`<button class="x" type="button" data-act="wkly-del" data-id="${esc(w.id)}" data-item="${esc(iid)}" aria-label="删除每周任务：${esc(w.t)}">×</button>`}`;
   return `<div class="td${on?' done':''}${sk?' skipped':''}${foc?' focus':''}"${o.find?' data-find':''}>
     <input type="checkbox" id="${cid}" data-act="rec" data-id="${esc(w.id)}" data-item="${esc(iid)}" data-v="${wk}"${on?' checked':''}${sk?' disabled':''} aria-label="这周完成：${esc(w.t)}">
-    ${T.editTodo===ctx+':'+w.id?`<form class="td-edit" data-form="todo-edit"><input class="field" id="te-${ctx}-${w.id}" name="t" value="${esc(w.t)}" aria-label="${rec?'修改这周的记录':'修改每周任务'}" data-edit="wkly" data-key="${ctx}:${esc(w.id)}" data-id="${esc(w.id)}" data-item="${esc(iid)}"${rec?` data-rec="${wk}"`:''} autocomplete="off"></form>`
+    ${T.editTodo===ctx+':'+w.id?`<form class="td-edit" data-form="todo-edit"><textarea class="field" rows="1" id="te-${ctx}-${w.id}" name="t" aria-label="${rec?'修改这周的记录':'修改每周任务'}" data-edit="wkly" data-key="${ctx}:${esc(w.id)}" data-id="${esc(w.id)}" data-item="${esc(iid)}"${rec?` data-rec="${wk}"`:''} autocomplete="off">${esc(w.t)}</textarea></form>`
       :`<button type="button" class="td-t" data-act="todo-edit" data-id="${esc(w.id)}" data-v="${ctx}" title="${rec?'点击修改，只改这一周':'点击修改，完成过的周不变'}"><span class="tx">${md(w.t)}</span></button>`}
     ${o.chip&&it?itemChip(it):''}<span class="tag rep" title="${w.gone?'这个每周任务已删除，这周的完成记录保留':'每周自动出现'}">每周</span>${sk?`<span class="tag skip">这周跳过</span><button type="button" class="wkb" data-act="wkly-unskip" data-id="${esc(w.id)}" data-v="${wk}" title="这周还是要做">恢复这周</button>`:''}${foc?focBtn(w.id,wk,true):''}${o.focus?'':focTag(w.id)}
     ${acts?`<span class="act">${acts}</span><button class="more" type="button" data-act="more" aria-label="更多操作">⋯</button>`:''}
@@ -1529,6 +1537,12 @@ const Motion=(()=>{
     el._hide=a;a.onfinish=()=>{el._hide=null;el.hidden=true;a.cancel()}}
   return {EASE,ok,before,after,slide,show,hide}
 })();
+/* the character offset inside el's text under a click (-1 when it cannot be told, e.g. a keyboard press) */
+function caretAt(el,e){if(!el||!e||!e.detail)return -1;let node=null,off=0;
+  if(document.caretPositionFromPoint){const p=document.caretPositionFromPoint(e.clientX,e.clientY);if(p){node=p.offsetNode;off=p.offset}}
+  else if(document.caretRangeFromPoint){const r=document.caretRangeFromPoint(e.clientX,e.clientY);if(r){node=r.startContainer;off=r.startOffset}}
+  if(!node||node.nodeType!==3||!el.contains(node))return -1;
+  let n=0;const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);while(w.nextNode()){if(w.currentNode===node)return n+off;n+=w.currentNode.nodeValue.length}return -1}
 /* iOS Safari shows :active only when the page listens to touches */
 document.addEventListener('touchstart',()=>{},{passive:true});
 /* the tab bar gets its shadow once the masthead has scrolled away */
@@ -1617,7 +1631,8 @@ document.addEventListener('click',async e=>{
     case 'theme':U.theme=v;saveUI();applyTheme();render();return;
     case 'tl-sec':U.tlSec=v;break;
     case 'cf-who':U.cfWho=v;break; case 'cf-tag':U.cfTag=v;break; case 'pick-area':U.pickArea=v;break;
-    case 'todo-edit':{T.editTodo=v+':'+id;render();const n=document.getElementById('te-'+v+'-'+id);if(n){n.focus();n.select()}return}
+    case 'todo-edit':{const tx=b.querySelector('.tx'),shown=tx?tx.textContent:'',at=caretAt(tx,e);T.editTodo=v+':'+id;render();const n=document.getElementById('te-'+v+'-'+id);
+      if(n){n.focus({preventScroll:true});const c=at>=0&&n.value===shown?at:n.value.length;n.setSelectionRange(c,c)}return}
     case 'ddl-open':{T.ddlOpen[id]=true;render();const n=document.getElementById('dd-'+v+'-'+id);if(n){n.focus();try{n.showPicker()}catch(err){}}return}
     case 'undo':if(undoSnap){D=adopt(undoSnap);undoSnap=null;document.getElementById('toast').hidden=true;commit('撤销');toast('已撤销')}return;
     case 'hide':snapshot();D.hidden=D.hidden||{};D.hidden[id]=v||id;commit('删除窗口');toast('已删除，可在设置里恢复',true);return;
@@ -1675,14 +1690,16 @@ document.getElementById('sync').addEventListener('click',()=>{if(!D)return;if(/e
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')Sync.refresh();else if(Sync.pending&&!Sync.pushing)Sync.push()});
 window.addEventListener('online',()=>{if(Sync.pending)Sync.push()});
 
-function saveTodoEdit(inp){T.editTodo='';const val=inp.value.trim();
+function saveTodoEdit(inp){T.editTodo='';const val=inp.value.replace(/\s*\n\s*/g,' ').trim();
   if(inp.dataset.edit==='wkly'){const id=inp.dataset.id,it=itemById(inp.dataset.item);const w=it&&(it.weekly||[]).find(x=>x.id===id);
     /* a ticked line in the week plan: change only that week's record (and its progress-log line) */
     const rw=inp.dataset.rec;if(rw){const r=recOf(rw,id);if(r&&val&&val!==(r.t||(w&&w.t))){D.weeks[rw].rec[id]=Object.assign({},r,{t:val,item:r.item||(it?it.id:'')});for(const l of D.logs)if(l.rec===id&&l.wk===rw)l.t='每周：'+val;commit('修改这周的记录')}else render();return}
     if(w&&val&&val!==w.t){freezeSeries(it,w);w.t=val;commit('修改每周任务')}else render();return}
   const td=todoById(inp.dataset.id);if(td&&val&&val!==td.t){td.t=val;commit('修改 To-Do')}else render()}
 document.addEventListener('focusout',e=>{const t=e.target;if(t.dataset&&(t.dataset.edit==='todo'||t.dataset.edit==='wkly')&&T.editTodo===t.dataset.key)saveTodoEdit(t)});
-document.addEventListener('keydown',e=>{const t=e.target;if(e.key==='Escape'&&t.dataset&&(t.dataset.edit==='todo'||t.dataset.edit==='wkly')){T.editTodo='';render()}});
+document.addEventListener('keydown',e=>{const t=e.target;if(!t.dataset||!(t.dataset.edit==='todo'||t.dataset.edit==='wkly'))return;
+  if(e.key==='Escape'){T.editTodo='';render();return}
+  if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();if(t.form&&t.form.requestSubmit)t.form.requestSubmit();else saveTodoEdit(t)}});
 
 const BUILD=(document.querySelector('meta[name="app-build"]')||{}).content||'dev';
 let lastCheck=0;
