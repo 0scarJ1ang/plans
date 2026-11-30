@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="app-build" content="1130-0557-47bec3">
+<meta name="app-build" content="1130-0605-6c7c5c">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>PhD Plans and Thinking</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -535,6 +535,11 @@ form.edit .field{background:var(--surface)}
 .wk-prog{height:3px;border-radius:3px;background:var(--hair);overflow:hidden;margin-bottom:4px}
 .wk-prog i{display:block;height:100%;border-radius:3px;background:var(--c)}
 .wk-it+.wk-it{border-top-color:var(--hair)}
+/* 其他 holds 杂事, 维度 and 思考: each module starts with a tinted label in its own tab colour */
+.wk-mod{--c:var(--muted);justify-self:start;display:flex;align-items:center;gap:7px;margin:10px 0 0;padding:4px 11px 4px 9px;border-radius:999px;background:color-mix(in srgb,var(--c) 11%,transparent);color:var(--c);font:600 12.5px/1.25 var(--f-body);letter-spacing:.02em;text-wrap:nowrap}
+.wk-mod[data-c="admin"]{--c:var(--c-admin)} .wk-mod[data-c="dim"]{--c:var(--c-dim)} .wk-mod[data-c="think"]{--c:var(--c-think)}
+.wk-mod .dot{width:6px;height:6px;margin:0;box-shadow:none}
+.wk-it+.wk-mod{margin-top:16px}
 /* rows: a little more air; separators start at the text, as in iOS lists */
 .td{padding:7px 0}
 .todos>.td{border-top:0}
@@ -1095,9 +1100,12 @@ function renderWeek(){
     let tot=0,dn=0;for(const [,g] of groups){tot+=g.w.length+g.t.length;dn+=g.w.filter(w=>recOn(wk,w.id)).length+g.t.filter(t=>t.done).length}
     /* in 科研 every lead project keeps its own group; the participate projects share one, each line tagged with its project */
     const part=a==='research'?groups.filter(([iid])=>{const it=itemById(iid);return it&&it.kind!=='proj'}):[];
+    /* in 其他 each module (杂事, 维度, 思考) starts with a small label in its own tab colour, so the modules stay apart */
+    let mod='';
     return `<section class="box wk-area" data-c="${a}"><div class="wk-area-h"><span class="dot" aria-hidden="true"></span><h2>${nm}</h2><span class="cnt">${dn}/${tot}</span></div><div class="wk-prog" aria-hidden="true"><i style="width:${tot?Math.round(dn/tot*100):0}%"></i></div>${
     groups.filter(x=>!part.includes(x)).map(([iid,g])=>{const it=itemById(iid);const [tab,sub]=it?tabFor(it):['week',''];
-      return `<div class="wk-it">${it?`<button class="wk-it-h" type="button" data-act="goto" data-tab="${tab}" data-sub="${sub}" data-target="it-${esc(it.id)}">${it.kind==='proj'?`<span class="proj-id">${esc(it.id)}</span>`:''}<span>${esc(it.kind==='promo'?label(it):it.title)}</span></button>`:'<span class="wk-it-h">已删除的条目</span>'}<div class="todos">${[false,true].map(fin=>lines(it,g,fin)).join('')}</div></div>`}).join('')}${
+      const m=a==='rest'?(it?secOf(it.area):'gone'):'';const lab=m&&m!==mod?`<h3 class="wk-mod" data-c="${m}"><span class="dot" aria-hidden="true"></span>${m==='gone'?'已删除':SECNAME[m]}</h3>`:'';mod=m;
+      return `${lab}<div class="wk-it">${it?`<button class="wk-it-h" type="button" data-act="goto" data-tab="${tab}" data-sub="${sub}" data-target="it-${esc(it.id)}">${it.kind==='proj'?`<span class="proj-id">${esc(it.id)}</span>`:''}<span>${esc(it.kind==='promo'?label(it):it.title)}</span></button>`:'<span class="wk-it-h">已删除的条目</span>'}<div class="todos">${[false,true].map(fin=>lines(it,g,fin)).join('')}</div></div>`}).join('')}${
     part.length?`<div class="wk-it wk-part"><button class="wk-it-h" type="button" data-act="goto" data-tab="research" data-sub="" data-target="r-collab"><span>Participate Project</span></button><div class="todos">${[false,true].map(fin=>focusFirst(part.flatMap(([iid,g])=>entries(itemById(iid),g,fin,true)))).join('')}</div></div>`:''}</section>`}).join('');
   const prev=addWeeks(wk,-1);const carry=planIds(prev).map(todoById).filter(t=>t&&!t.done&&!t.del&&!inWeek(t.id,wk));
   const open=liveTodos().filter(t=>!t.done&&!inWeek(t.id,wk));
@@ -1447,7 +1455,7 @@ const Motion=(()=>{
   const LIN=(()=>{try{return CSS.supports('transition-timing-function','linear(0, 1)')}catch(e){return false}})();
   const EASE=LIN&&getComputedStyle(document.documentElement).getPropertyValue('--spring').trim()||'cubic-bezier(.32,.72,0,1)';
   const OUT='cubic-bezier(.22,1,.36,1)';
-  const SEL='.td,.lc,.it,.grp-s,.sub-x,.wk-area,.wk-it,.log-e,.tl-p,.fr,.stu,.inbox-i,.row-foot,.sub-k,.cluster-k,.ch-box,form';
+  const SEL='.td,.lc,.it,.grp-s,.sub-x,.wk-area,.wk-mod,.wk-it,.log-e,.tl-p,.fr,.stu,.inbox-i,.row-foot,.sub-k,.cluster-k,.ch-box,form';
   const rm=matchMedia('(prefers-reduced-motion: reduce)');
   const ok=()=>!rm.matches&&typeof Element.prototype.animate==='function';
   let lastSig='';
@@ -1457,6 +1465,7 @@ const Motion=(()=>{
     if(el.dataset.key)return 'k:'+el.dataset.key;
     const c=el.classList;
     if(c.contains('wk-area'))return 'wa:'+el.dataset.c;
+    if(c.contains('wk-mod'))return 'wm:'+el.dataset.c;
     if(c.contains('wk-it')){const h=el.querySelector('.wk-it-h');return h?'wi:'+(h.dataset.target||h.textContent):''}
     if(c.contains('tl-p')){const w=el.querySelector('.tl-when');return w?'tl:'+w.textContent:''}
     const cb=el.querySelector('input[type=checkbox]');if(cb)return 'cb:'+(cb.id||cb.dataset.act+':'+cb.dataset.id);
