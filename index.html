@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="app-build" content="1127-0937-36c2d3">
+<meta name="app-build" content="1130-0557-47bec3">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>PhD Plans and Thinking</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -18,7 +18,7 @@
    the week sheet pulls to-dos from every area; each area sheet is trackers (status, to-do/DDL, progress log) then reference notes. */
 :root{
   --bg:#FBFBFD; --surface:#FFFFFF; --sunk:#F3F5F8; --ink:#1E293B; --muted:#64748B; --line:#E2E8F0; --hair:#EEF1F5; --grid:transparent;
-  --c-research:#3A6EA5; --c-exp:#3D7F63; --c-dim:#B0506E; --c-admin:#7556A8; --c-think:#8E6A2E;
+  --c-research:#3A6EA5; --c-exp:#3D7F63; --c-dim:#B0506E; --c-admin:#7556A8; --c-think:#8E6A2E; --c-rest:#475569;
   --accent:#8E6A2E; --accent-hi:#D4A562; --accent-soft:#FAF4EA; --on-accent:#FFFFFF; --btn:#1E293B; --on-btn:#FFFFFF;
   --p0:#C62E3A; --p0-bg:#FDEEEF; --p1:#A15C07; --p1-bg:#FBF3E4; --p2:#2F7D57; --p2-bg:#E9F6EF; --p3:#64748B; --p3-bg:#F1F5F9;
   --ok:#2F7D57; --warn:#A15C07; --bad:#C62E3A; --shadow:rgba(15,23,42,.12); --card-shadow:0 1px 2px rgba(15,23,42,.04),0 6px 20px -12px rgba(15,23,42,.10);
@@ -30,14 +30,14 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0B1220; --surface:#151D2E; --sunk:#1F2A3D; --ink:#F1F5F9; --muted:#94A3B8; --line:#2A364C; --hair:#222D41; --grid:transparent;
-  --c-research:#8AB4E8; --c-exp:#7CCBA6; --c-dim:#EE9BB5; --c-admin:#BBA3E8; --c-think:#E4B976;
+  --c-research:#8AB4E8; --c-exp:#7CCBA6; --c-dim:#EE9BB5; --c-admin:#BBA3E8; --c-think:#E4B976; --c-rest:#A3B1C6;
   --accent:#E4B976; --accent-hi:#E4B976; --accent-soft:rgba(228,185,118,.13); --on-accent:#0F172A; --btn:#F1F5F9; --on-btn:#0F172A;
   --p0:#F2848B; --p0-bg:rgba(242,132,139,.14); --p1:#E9B872; --p1-bg:rgba(228,185,118,.14); --p2:#74D0A1; --p2-bg:rgba(116,208,161,.13); --p3:#A3AEBD; --p3-bg:rgba(148,163,184,.14);
   --ok:#74D0A1; --warn:#E9B872; --bad:#F2848B; --shadow:rgba(0,0,0,.5); --card-shadow:0 8px 24px -14px rgba(0,0,0,.6); --glass:rgba(11,18,32,.72); --card-line:rgba(255,255,255,.06); --lift:0 1px 2px rgba(0,0,0,.4),0 3px 10px -3px rgba(0,0,0,.5); color-scheme:dark;
 }}
 :root[data-theme="dark"]{
   --bg:#0B1220; --surface:#151D2E; --sunk:#1F2A3D; --ink:#F1F5F9; --muted:#94A3B8; --line:#2A364C; --hair:#222D41; --grid:transparent;
-  --c-research:#8AB4E8; --c-exp:#7CCBA6; --c-dim:#EE9BB5; --c-admin:#BBA3E8; --c-think:#E4B976;
+  --c-research:#8AB4E8; --c-exp:#7CCBA6; --c-dim:#EE9BB5; --c-admin:#BBA3E8; --c-think:#E4B976; --c-rest:#A3B1C6;
   --accent:#E4B976; --accent-hi:#E4B976; --accent-soft:rgba(228,185,118,.13); --on-accent:#0F172A; --btn:#F1F5F9; --on-btn:#0F172A;
   --p0:#F2848B; --p0-bg:rgba(242,132,139,.14); --p1:#E9B872; --p1-bg:rgba(228,185,118,.14); --p2:#74D0A1; --p2-bg:rgba(116,208,161,.13); --p3:#A3AEBD; --p3-bg:rgba(148,163,184,.14);
   --ok:#74D0A1; --warn:#E9B872; --bad:#F2848B; --shadow:rgba(0,0,0,.5); --card-shadow:0 8px 24px -14px rgba(0,0,0,.6); --glass:rgba(11,18,32,.72); --card-line:rgba(255,255,255,.06); --lift:0 1px 2px rgba(0,0,0,.4),0 3px 10px -3px rgba(0,0,0,.5); color-scheme:dark;
@@ -398,7 +398,7 @@ textarea.goal{font-size:15px;min-height:0}
 .plan{display:grid;gap:14px}
 .plan-sum{display:grid;gap:6px}
 .wk-area{--c:var(--c-think);gap:0;padding:14px 18px 8px}
-.wk-area[data-c="research"]{--c:var(--c-research)} .wk-area[data-c="dim"]{--c:var(--c-dim)} .wk-area[data-c="exp"]{--c:var(--c-exp)} .wk-area[data-c="admin"]{--c:var(--c-admin)}
+.wk-area[data-c="research"]{--c:var(--c-research)} .wk-area[data-c="exp"]{--c:var(--c-exp)} .wk-area[data-c="rest"]{--c:var(--c-rest)}
 .wk-area-h{display:flex;align-items:center;gap:10px;padding-bottom:8px;border-bottom:2px solid var(--c)}
 .wk-area-h h2{font:600 18px/1.2 var(--f-display);margin:0;color:var(--c)}
 .wk-area-h .cnt{margin-left:auto;font:500 12.5px var(--f-mono);color:var(--muted)}
@@ -1077,21 +1077,25 @@ function renderWeek(){
   const skippedW=weeklyFor(wk,true).filter(x=>skipOn(wk,x.w.id));
   const done=plan.filter(t=>t.done).length+doneW.length,total=plan.length+allW.length;
   const openPlan=plan.filter(t=>!t.done),donePlan=plan.filter(t=>t.done);
-  const byArea={};const slot=(it,iid)=>{const a=it?secOf(it.area):'other';const A=byArea[a]=byArea[a]||{};return A[iid]=A[iid]||{w:[],t:[]}};
+  /* three cards (2026-11-30, user: the week plan is 科研, 经历 and one card for the rest): 杂事, 维度 and 思考 share
+     「其他」, their groups in tab order (lines of deleted items last); the tabs themselves stay as they are */
+  const CARDS=[['research','科研'],['exp','经历'],['rest','其他']];
+  const cardOf=it=>{const s=it&&secOf(it.area);return s==='research'||s==='exp'?s:'rest'};
+  const SEC_I=Object.fromEntries(SECTIONS.map(([s],i)=>[s,i]));const secRank=it=>it?SEC_I[secOf(it.area)]:SECTIONS.length;
+  const byArea={};const slot=(it,iid)=>{const a=cardOf(it);const A=byArea[a]=byArea[a]||{};return A[iid]=A[iid]||{w:[],t:[]}};
   for(const x of allW)slot(x.it,x.iid).w.push(x.w);
   for(const t of plan)slot(itemById(t.item),t.item).t.push(t);
-  const AREA_C={research:'research',exp:'exp',dim:'dim',admin:'admin'};
   /* in every group this week's focus lines come first, on their own: open ones before the rest, and done ones (which
      still go to the end of the group) before the other done ones */
   const entries=(it,g,fin,chip)=>[...g.w.filter(w=>recOn(wk,w.id)===fin).map(w=>({f:isFocus(wk,w.id),h:weeklyLine(it,w,'wk',{wk,noDel:true,find:true,focus:true,chip})})),
     ...g.t.filter(t=>!!t.done===fin).sort(byDdl).map(t=>({f:isFocus(wk,t.id),h:todoLine(t,'wk',{wk,remove:true,noWeek:true,noDel:true,find:true,focus:true,chip})}))];
   const focusFirst=es=>[...es.filter(e=>e.f),...es.filter(e=>!e.f)].map(e=>e.h).join('');
   const lines=(it,g,fin,chip)=>focusFirst(entries(it,g,fin,chip));
-  const planHtml=[...SECTIONS.map(x=>x[0]),'other'].filter(a=>byArea[a]).map(a=>{const groups=Object.entries(byArea[a]).sort(([x],[y])=>byProj(itemById(x)||{},itemById(y)||{}));
+  const planHtml=CARDS.filter(([a])=>byArea[a]).map(([a,nm])=>{const groups=Object.entries(byArea[a]).sort(([x],[y])=>{const p=itemById(x),q=itemById(y);return secRank(p)-secRank(q)||byProj(p||{},q||{})});
     let tot=0,dn=0;for(const [,g] of groups){tot+=g.w.length+g.t.length;dn+=g.w.filter(w=>recOn(wk,w.id)).length+g.t.filter(t=>t.done).length}
     /* in 科研 every lead project keeps its own group; the participate projects share one, each line tagged with its project */
     const part=a==='research'?groups.filter(([iid])=>{const it=itemById(iid);return it&&it.kind!=='proj'}):[];
-    return `<section class="box wk-area" data-c="${AREA_C[a]||'think'}"><div class="wk-area-h"><span class="dot" aria-hidden="true"></span><h2>${SECNAME[a]||'其他'}</h2><span class="cnt">${dn}/${tot}</span></div><div class="wk-prog" aria-hidden="true"><i style="width:${tot?Math.round(dn/tot*100):0}%"></i></div>${
+    return `<section class="box wk-area" data-c="${a}"><div class="wk-area-h"><span class="dot" aria-hidden="true"></span><h2>${nm}</h2><span class="cnt">${dn}/${tot}</span></div><div class="wk-prog" aria-hidden="true"><i style="width:${tot?Math.round(dn/tot*100):0}%"></i></div>${
     groups.filter(x=>!part.includes(x)).map(([iid,g])=>{const it=itemById(iid);const [tab,sub]=it?tabFor(it):['week',''];
       return `<div class="wk-it">${it?`<button class="wk-it-h" type="button" data-act="goto" data-tab="${tab}" data-sub="${sub}" data-target="it-${esc(it.id)}">${it.kind==='proj'?`<span class="proj-id">${esc(it.id)}</span>`:''}<span>${esc(it.kind==='promo'?label(it):it.title)}</span></button>`:'<span class="wk-it-h">已删除的条目</span>'}<div class="todos">${[false,true].map(fin=>lines(it,g,fin)).join('')}</div></div>`}).join('')}${
     part.length?`<div class="wk-it wk-part"><button class="wk-it-h" type="button" data-act="goto" data-tab="research" data-sub="" data-target="r-collab"><span>Participate Project</span></button><div class="todos">${[false,true].map(fin=>focusFirst(part.flatMap(([iid,g])=>entries(itemById(iid),g,fin,true)))).join('')}</div></div>`:''}</section>`}).join('');
