@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="app-build" content="1130-0638-0fabe0">
+<meta name="app-build" content="1202-0921-274b98">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>PhD Plans and Thinking</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -407,8 +407,6 @@ textarea.goal{font-size:15px;min-height:0}
 #tab-research[aria-selected="true"]{border-bottom-color:var(--c-research)} #tab-exp[aria-selected="true"]{border-bottom-color:var(--c-exp)}
 #tab-dim[aria-selected="true"]{border-bottom-color:var(--c-dim)} #tab-admin[aria-selected="true"]{border-bottom-color:var(--c-admin)} #tab-think[aria-selected="true"]{border-bottom-color:var(--c-think)}
 @media (max-width:560px){.wk-area{padding:12px 12px 6px}.wk-it .todos{padding-left:6px}}
-/* phone: in the merged participate group the project tag drops under the task text instead of squeezing it */
-@media (max-width:560px){.wk-part .td-t{flex-basis:calc(100% - 30px)}.wk-part .td>.ichip{margin-left:26px;max-width:calc(100% - 90px)}.wk-part .td>.more{margin-left:auto}}
 .tag.rep{color:var(--accent);background:var(--accent-soft)}
 .rep-l{display:flex;gap:4px;align-items:center;font-size:12.5px;color:var(--muted);white-space:nowrap;cursor:pointer}
 .it-row select.st{border-color:transparent;background-color:transparent}
@@ -646,6 +644,68 @@ html{-webkit-tap-highlight-color:transparent}
 .toast:not([hidden]),.update:not([hidden]){animation:rise .5s var(--spring)}
 @keyframes drop{from{opacity:0;transform:translateY(-4px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes rise{from{opacity:0;transform:translate(-50%,12px) scale(.97)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+/* ---- to-do and weekly rows (2026-12-02, user: the badges did not line up and the task text was squeezed) ----
+   checkbox | text, which takes the width | status: DDL or 每周 | toggles: 本周, 重点; a project chip goes under the text.
+   Wider screens: a grid; checkbox, status and toggles sit on the text's first line and the toggles keep their box at
+   the right end even when empty, so the badges line up row under row. Phones: the badges stay at the right of a short
+   line and move under a long one (still at the right), so the text gets the whole width. The other actions take no
+   room while unused: with a mouse they show over the status while the row is hovered, the toggles staying put; on
+   phones and touch screens they open under the row from ⋯ as before. A line being edited wraps as before. */
+.td.ln{display:grid;grid-template-columns:[cb] auto [t] minmax(0,1fr) [i] auto [g] auto [more] auto [end];align-items:start;gap:0;position:relative}
+.td.ln>input[type=checkbox]{grid-row:1;grid-column:cb/t;margin:4px 8px 0 0}
+.td.ln>.td-t{grid-row:1;grid-column:t/i;min-width:0}
+.td.ln>.td-s{display:contents}
+.td-s>.ichip{grid-row:2;grid-column:t/i;justify-self:start;max-width:100%;margin:2px 0 1px}
+.td-s>.td-i,.td-s>.td-g{display:flex;align-items:center;gap:6px;min-height:26px;white-space:nowrap}
+.td-s>.td-i>*,.td-s>.td-g>*{flex:none}
+.td-s>.td-i{grid-row:1;grid-column:i/g;margin-left:12px}
+.td-s>.td-g{grid-row:1;grid-column:g/more;margin-left:12px}
+.td-s>.td-i+.td-g{margin-left:6px}
+.td-s>.td-g:empty{margin-left:0}
+.td.ln>.more{grid-row:1;grid-column:more/end;align-self:start;height:26px;margin-left:4px}
+.td.focus{--row-tint:var(--p1-bg)}
+@media (min-width:561px){
+  /* the empty toggle box keeps its room in the week plan, and in any other card that shows a toggle somewhere */
+  :is(.plan,.box:has(.td-g>*),.it:has(.td-g>*)) .td-s>.td-i+.td-g:empty{margin-left:6px}
+  :is(.plan,.box:has(.td-g>*),.it:has(.td-g>*)) .td-s>.td-i+.td-g:empty::before{content:"重点";visibility:hidden;font:600 11.5px var(--f-mono);padding:3px 5px}
+  .td.ln.show-act>.act{grid-row:3;grid-column:t/end;margin-top:6px}
+}
+@media (hover:hover) and (min-width:561px){
+  .td.ln>.act{position:absolute;grid-row:1;grid-column:i/more;right:0;top:0;height:26px;width:max-content;padding-left:26px;z-index:1;display:flex;align-items:center;gap:2px;border-radius:0 5px 5px 0;
+    background:linear-gradient(var(--row-tint,transparent),var(--row-tint,transparent)) var(--surface);
+    -webkit-mask:linear-gradient(90deg,transparent,#000 24px);mask:linear-gradient(90deg,transparent,#000 24px);
+    pointer-events:none;opacity:0;transition:opacity .14s var(--out),background-color .15s}
+  .td.ln:has(.td-g>*)>.act{grid-column:i/g}
+  /* shown while the row is hovered or keyboard-focused; hidden, it lets every click through to the text under it */
+  .td.ln:hover>.act,.td.ln:has(:focus-visible)>.act,.td.ln>.act:focus-within{opacity:1}
+  .td.ln:hover>.act>*,.td.ln:has(:focus-visible)>.act>*,.td.ln>.act:focus-within>*{pointer-events:auto}
+  /* over the text's hover band the actions continue it */
+  .td.ln>.td-t:hover~.act{background:var(--sunk)}
+}
+@media (max-width:560px){
+  .td.ln{display:flex;flex-wrap:wrap;align-items:flex-start;gap:3px 10px;padding-left:26px;padding-right:30px}
+  .td.ln.focus{padding-left:34px;padding-right:38px}
+  .td.ln>input[type=checkbox]{position:absolute;left:0;top:11px;margin:0}
+  .td.ln.focus>input[type=checkbox]{left:8px}
+  .td.ln>.td-t{flex:1 1 auto;max-width:100%}
+  .td.ln>.td-s{display:flex;flex:1 0 auto;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:4px 6px;max-width:100%}
+  /* a project chip always goes under the text, its row's badges beside it on the right */
+  .td.ln:has(>.td-s>.ichip)>.td-s{flex-basis:100%}
+  .td-s>.ichip{margin:0 auto 0 0}
+  .td-s>.td-i,.td-s>.td-g,.td-s>.td-i+.td-g{margin:0}
+  .td-s>.td-g:empty{display:none}
+  .td.ln>.more{display:inline-block;position:absolute;right:0;top:10px;margin:0;height:auto}
+  .td.ln.focus>.more{right:8px}
+  .td.ln>.act{display:none}
+  .td.ln.show-act>.act{display:flex;flex-wrap:wrap;flex-basis:100%;justify-content:flex-end;gap:6px;margin-top:4px;opacity:1}
+}
+/* editing: the wrapping row again, the text area across and everything else under it */
+.td.ln:has(>.td-edit){display:flex;gap:6px 8px}
+.td.ln:has(>.td-edit)>.td-s{display:contents}
+.td.ln:has(>.td-edit) .td-s>*,.td.ln:has(>.td-edit)>.more{margin:0}
+.td.ln:has(>.td-edit)>input[type=checkbox]{margin:0;top:13px}
+@media (max-width:560px){.td.ln:has(>.td-edit){padding-right:0}.td.ln.focus:has(>.td-edit){padding-right:8px}.td.ln:has(>.td-edit)>.more{position:static}}
+@media (hover:hover) and (min-width:561px){.td.ln:has(>.td-edit)>.act{position:static;width:auto;height:auto;padding:0;background:none;-webkit-mask:none;mask:none;pointer-events:auto;opacity:1}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style>
 </head>
@@ -918,15 +978,20 @@ function dueBadge(t){if(t.done||!t.ddl)return '';const n=daysTo(t.ddl);if(n===nu
   return `<span class="due ${n<=7?'soon':'later'}">${n<=7?'还剩 '+n+' 天':mdShort(t.ddl)}</span>`}
 function itemChip(it){const [tab,sub]=tabFor(it);return `<button class="ichip" type="button" data-act="goto" data-tab="${tab}" data-sub="${sub}" data-target="it-${esc(it.id)}" title="${esc(label(it))}">${esc(label(it))}</button>`}
 function wkBtn(t,wk){const on=inWeek(t.id,wk);return `<button type="button" class="wkb${on?' on':''}" data-act="wk-toggle" data-id="${esc(t.id)}" data-v="${wk}" aria-pressed="${on}" title="${on?'从这周计划移除':'加入这周计划'}">${on?(wk===CUR_WK?'本周':'已排'):'+本周'}</button>`}
+/* the rest of a to-do or weekly row after its text (2026-12-02, user: the badges did not line up and the task text
+   was squeezed), in one box: the project chip, the status (DDL or 每周) and the toggles (本周, 重点), the last two in
+   boxes of their own so they line up row under row; the other actions are not in it and take no room while unused
+   (see .td.ln in the styles) */
+const lineEnd=(chip,info,tog)=>chip||info||tog?`<span class="td-s">${chip}${info?`<span class="td-i">${info}</span>`:''}${info||tog?`<span class="td-g">${tog}</span>`:''}</span>`:'';
 function todoLine(t,ctx,o={}){
   const it=itemById(t.item);const cid=`cb-${ctx}-${t.id}`;const wk=o.wk||CUR_WK;
   const ddl=o.noDdl?'':(t.ddl||T.ddlOpen[t.id])?`<input type="date" id="dd-${ctx}-${t.id}" class="ddl" data-act="ddl" data-id="${esc(t.id)}" value="${esc(t.ddl||'')}" aria-label="DDL：${esc(t.t)}">`:(t.done?'':`<button type="button" class="wkb" data-act="ddl-open" data-id="${esc(t.id)}" data-v="${ctx}">DDL</button>`);
   const inW=!o.noWeek&&!t.del&&inWeek(t.id,wk);const foc=o.focus&&isFocus(wk,t.id);
-  return `<div class="td${t.done?' done':''}${foc?' focus':''}"${o.find?' data-find':''}>
+  return `<div class="td ln${t.done?' done':''}${foc?' focus':''}"${o.find?' data-find':''}>
     <input type="checkbox" id="${cid}" data-act="done" data-id="${esc(t.id)}"${t.done?' checked':''} aria-label="完成：${esc(t.t)}">
     ${T.editTodo===ctx+':'+t.id?`<form class="td-edit" data-form="todo-edit"><textarea class="field" rows="1" id="te-${ctx}-${t.id}" name="t" aria-label="修改 To-Do" data-edit="todo" data-key="${ctx}:${esc(t.id)}" data-id="${esc(t.id)}" autocomplete="off">${esc(t.t)}</textarea></form>`
       :`<button type="button" class="td-t" data-act="todo-edit" data-id="${esc(t.id)}" data-v="${ctx}" title="点击修改"><span class="tx">${md(t.t)}</span>${t.del?' <span class="tag">已删除</span>':''}</button>`}
-    ${o.chip&&it?itemChip(it):''}${dueBadge(t)}${inW?wkBtn(t,wk):''}${foc?focBtn(t.id,wk,true):''}${o.focus?'':focTag(t.id)}
+    ${lineEnd(o.chip&&it?itemChip(it):'',dueBadge(t),`${inW?wkBtn(t,wk):''}${foc?focBtn(t.id,wk,true):''}${o.focus?'':focTag(t.id)}`)}
     <span class="act">${o.focus&&!foc&&!t.done?focBtn(t.id,wk,false):''}${ddl}${o.noWeek||t.del||inW||t.done?'':wkBtn(t,wk)}${o.remove?`<button class="x" type="button" data-act="wk-remove" data-id="${esc(t.id)}" data-v="${o.wk}" aria-label="移出这周计划" title="移出这周">−</button>`:''}${t.done||t.del?'':`<button type="button" class="wkb" data-act="to-weekly" data-id="${esc(t.id)}" title="改成每周任务">↻每周</button>`}${o.noDel||t.del?'':`<button class="x" type="button" data-act="todo-del" data-id="${esc(t.id)}" aria-label="删除 To-Do：${esc(t.t)}">×</button>`}</span><button class="more" type="button" data-act="more" aria-label="更多操作">⋯</button>
   </div>`}
 /* weekly tasks: belong to an item, show up every week, done state kept per week */
@@ -950,11 +1015,12 @@ const weeklyFor=(wk,all)=>{const end=weekRange(wk)[1];const seen=new Set();
 function weeklyLine(it,w,ctx,o={}){const wk=o.wk||CUR_WK;const on=recOn(wk,w.id);const sk=!on&&skipOn(wk,w.id);const cid=`wr-${ctx}-${w.id}`;const foc=o.focus&&isFocus(wk,w.id);const iid=it?it.id:'';
   const rec=!!o.wk&&on;  // a ticked line in the week plan is that week's record: editing it changes only that week
   const acts=`${o.focus&&!foc&&!on?focBtn(w.id,wk,false):''}${on||sk?'':`<button type="button" class="wkb" data-act="wkly-skip" data-id="${esc(w.id)}" data-v="${wk}" title="只是这周不做，之前和之后的周照常出现">这周跳过</button>`}${w.gone?'':`<button type="button" class="wkb" data-act="to-once" data-id="${esc(w.id)}" data-item="${esc(iid)}" title="改成一次性 To-Do（放进本周）">改为一次</button>`}${o.noDel||w.gone?'':`<button class="x" type="button" data-act="wkly-del" data-id="${esc(w.id)}" data-item="${esc(iid)}" aria-label="删除每周任务：${esc(w.t)}">×</button>`}`;
-  return `<div class="td${on?' done':''}${sk?' skipped':''}${foc?' focus':''}"${o.find?' data-find':''}>
+  return `<div class="td ln${on?' done':''}${sk?' skipped':''}${foc?' focus':''}"${o.find?' data-find':''}>
     <input type="checkbox" id="${cid}" data-act="rec" data-id="${esc(w.id)}" data-item="${esc(iid)}" data-v="${wk}"${on?' checked':''}${sk?' disabled':''} aria-label="这周完成：${esc(w.t)}">
     ${T.editTodo===ctx+':'+w.id?`<form class="td-edit" data-form="todo-edit"><textarea class="field" rows="1" id="te-${ctx}-${w.id}" name="t" aria-label="${rec?'修改这周的记录':'修改每周任务'}" data-edit="wkly" data-key="${ctx}:${esc(w.id)}" data-id="${esc(w.id)}" data-item="${esc(iid)}"${rec?` data-rec="${wk}"`:''} autocomplete="off">${esc(w.t)}</textarea></form>`
       :`<button type="button" class="td-t" data-act="todo-edit" data-id="${esc(w.id)}" data-v="${ctx}" title="${rec?'点击修改，只改这一周':'点击修改，完成过的周不变'}"><span class="tx">${md(w.t)}</span></button>`}
-    ${o.chip&&it?itemChip(it):''}<span class="tag rep" title="${w.gone?'这个每周任务已删除，这周的完成记录保留':'每周自动出现'}">每周</span>${sk?`<span class="tag skip">这周跳过</span><button type="button" class="wkb" data-act="wkly-unskip" data-id="${esc(w.id)}" data-v="${wk}" title="这周还是要做">恢复这周</button>`:''}${foc?focBtn(w.id,wk,true):''}${o.focus?'':focTag(w.id)}
+    ${lineEnd(o.chip&&it?itemChip(it):'',`<span class="tag rep" title="${w.gone?'这个每周任务已删除，这周的完成记录保留':'每周自动出现'}">每周</span>${sk?'<span class="tag skip">这周跳过</span>':''}`,
+      `${sk?`<button type="button" class="wkb" data-act="wkly-unskip" data-id="${esc(w.id)}" data-v="${wk}" title="这周还是要做">恢复这周</button>`:''}${foc?focBtn(w.id,wk,true):''}${o.focus?'':focTag(w.id)}`)}
     ${acts?`<span class="act">${acts}</span><button class="more" type="button" data-act="more" aria-label="更多操作">⋯</button>`:''}
   </div>`}
 function todoAdd(it){return `<form class="add slim" data-form="todo-add" data-item="${esc(it.id)}">
@@ -1654,7 +1720,9 @@ document.addEventListener('click',async e=>{
     case 'cf-who':U.cfWho=v;break; case 'cf-tag':U.cfTag=v;break; case 'pick-area':U.pickArea=v;break;
     case 'todo-edit':{const tx=b.querySelector('.tx'),shown=tx?tx.textContent:'',at=caretAt(tx,e);T.editTodo=v+':'+id;render();const n=document.getElementById('te-'+v+'-'+id);
       if(n){n.focus({preventScroll:true});const c=at>=0&&n.value===shown?at:n.value.length;n.setSelectionRange(c,c)}return}
-    case 'ddl-open':{T.ddlOpen[id]=true;render();const n=document.getElementById('dd-'+v+'-'+id);if(n){n.focus();try{n.showPicker()}catch(err){}}return}
+    /* the new date field sits with the row's other actions: where those open from ⋯ (phones), the re-render closed
+       them, so open them again or the field stays hidden and the picker cannot open */
+    case 'ddl-open':{T.ddlOpen[id]=true;render();const n=document.getElementById('dd-'+v+'-'+id);if(n){const row=n.closest('.td');if(row&&!n.offsetParent)row.classList.add('show-act');n.focus();try{n.showPicker()}catch(err){}}return}
     case 'undo':if(undoSnap){D=adopt(undoSnap);undoSnap=null;document.getElementById('toast').hidden=true;commit('撤销');toast('已撤销')}return;
     case 'hide':snapshot();D.hidden=D.hidden||{};D.hidden[id]=v||id;commit('删除窗口');toast('已删除，可在设置里恢复',true);return;
     case 'wkly-skip':{snapshot();const w=ensureWeek(v);w.skip=w.skip||{};w.skip[id]=true;delete w.focus[id];commit('这周跳过');toast('这周跳过了，其他周照常',true);return}
