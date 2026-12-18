@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="app-build" content="1203-0746-edf6e3">
+<meta name="app-build" content="1218-0631-af076b">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>PhD Plans and Thinking</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -788,29 +788,44 @@ const nowHM=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinute
 function isoWeek(d){const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y=t.getUTCFullYear();const w=Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7);return y+'-W'+pad(w)}
 function weekMonday(wk){const m=/^(\d{4})-W(\d{2})$/.exec(wk);const y=+m[1],w=+m[2];const jan4=new Date(y,0,4);const day=jan4.getDay()||7;return new Date(y,0,4-day+1+(w-1)*7)}
 const isoStep=(wk,n)=>{const m=weekMonday(wk);m.setDate(m.getDate()+7*n);return isoWeek(m)};
+const mondayOf=wk=>iso(weekMonday(wk)), isoSunday=wk=>{const m=weekMonday(wk);m.setDate(m.getDate()+6);return iso(m)};
 /* merged weeks (2026-12-03, user: a stretch of days across two weeks planned as one week, the days around it off,
    normal weeks before and after it): weeks[first].span = {last, days} makes the ISO weeks first..last
    one plan, kept under the first week's key; days = [from, to] are the dates it is called by. The dates around them still
    belong to it, so every date has exactly one plan. Every week key the app passes around (CUR_WK, U.week, addWeeks,
-   data-v) is the head of its run: a week of its own, or the first week of a merged run. */
+   data-v) is the head of its run: a week of its own, or the first week of a merged run.
+   A plan may also start or end inside an ISO week (2026-12-18): days before its first Monday or after its last Sunday are
+   its own, and the plan next to it gives them up (see planStart). A single week can have days like that too (last = itself). */
 const WK_RE=/^\d{4}-W\d{2}$/,DAY_RE=/^\d{4}-\d{2}-\d{2}$/;
 function spansOf(weeks){const S={},H={};
   for(const k of Object.keys(weeks||{}).sort()){const s=weeks[k]&&weeks[k].span;
-    if(H[k]||!WK_RE.test(k)||!s||!WK_RE.test(s.last||'')||s.last<=k)continue;
+    if(H[k]||!WK_RE.test(k)||!s||!WK_RE.test(s.last||'')||s.last<k)continue;
     const run=[];for(let x=isoStep(k,1);x<=s.last&&run.length<8;x=isoStep(x,1))run.push(x);
-    const d=s.days;S[k]={last:run[run.length-1],days:Array.isArray(d)&&d.length===2&&DAY_RE.test(d[0])&&DAY_RE.test(d[1])&&d[0]<=d[1]?d.slice():null};
-    for(const x of run)H[x]=k}
+    const last=run.length?run[run.length-1]:k,d=s.days;
+    const days=Array.isArray(d)&&d.length===2&&DAY_RE.test(d[0])&&DAY_RE.test(d[1])&&d[0]<=d[1]&&d[0]<=isoSunday(last)&&d[1]>=mondayOf(k)?d.slice():null;
+    if(last===k&&!days)continue;
+    S[k]={last,days};for(const x of run)H[x]=k}
   return {S,H}}
 let SPAN={},HEAD={},CUR_WK=isoWeek(TODAY);
-function setSpans(weeks){const r=spansOf(weeks);SPAN=r.S;HEAD=r.H;CUR_WK=headOf(isoWeek(TODAY))}
+function setSpans(weeks){const r=spansOf(weeks);SPAN=r.S;HEAD=r.H;CUR_WK=planOf(TODAY_ISO)}
 const headOf=wk=>HEAD[wk]||wk, lastOf=wk=>SPAN[wk]?SPAN[wk].last:wk;
 /* n plans forward or back, a merged run counting as one */
 function addWeeks(wk,n){let k=headOf(wk);for(let i=0;i<Math.abs(n);i++)k=headOf(isoStep(n>0?lastOf(k):k,n>0?1:-1));return k}
-/* the dates a plan covers: Monday of its first week to Sunday of its last */
-function weekRange(wk){const m=weekMonday(wk);const s=weekMonday(lastOf(wk));s.setDate(s.getDate()+6);return [iso(m),iso(s)]}
+const dayPlus=(s,n)=>{const d=parseD(s);d.setDate(d.getDate()+n);return iso(d)};
+const sundayOf=wk=>isoSunday(lastOf(wk));
+/* a plan starts on the Monday of its first week, unless its own days start before it (the plan before gives them up) or
+   the plan before it has days running past its own last Sunday (then it starts the day after them) */
+function planStart(k){const m=mondayOf(k),p=headOf(isoStep(k,-1)),d=SPAN[k]&&SPAN[k].days,q=SPAN[p]&&SPAN[p].days;
+  if(d&&d[0]<m&&d[0]>mondayOf(p))return d[0];
+  return q&&q[1]>sundayOf(p)&&q[1]<sundayOf(k)?dayPlus(q[1],1):m}
+/* the dates a plan covers: from its start to the day before the next plan's, so every date has exactly one plan */
+function weekRange(wk){return [planStart(wk),dayPlus(planStart(headOf(isoStep(lastOf(wk),1))),-1)]}
+/* the plan a date belongs to: its ISO week's, unless a plan next to it has claimed the date */
+function planOf(day){const k=headOf(isoWeek(parseD(day))),r=weekRange(k);
+  return day<r[0]?headOf(isoStep(k,-1)):day>r[1]?headOf(isoStep(lastOf(k),1)):k}
 /* the dates a plan is called by, and its name ('W07'; 'W07–08' for a merged run) */
 const weekDays=wk=>(SPAN[wk]&&SPAN[wk].days)||weekRange(wk);
-const wkName=wk=>wk.slice(5)+(SPAN[wk]?'–'+SPAN[wk].last.slice(6):'');
+const wkName=wk=>wk.slice(5)+(lastOf(wk)!==wk?'–'+lastOf(wk).slice(6):'');
 function hash(s){let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return (h>>>0).toString(36)}
 const isObj=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
