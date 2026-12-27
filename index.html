@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="app-build" content="1227-0635-71a9d2">
+<meta name="app-build" content="1227-0656-e96a0f">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>PhD Plans and Thinking</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -715,108 +715,166 @@ html{-webkit-tap-highlight-color:transparent}
 .td.ln:has(>.td-edit)>input[type=checkbox]{margin:0;top:13px}
 @media (max-width:560px){.td.ln:has(>.td-edit){padding-right:0}.td.ln.focus:has(>.td-edit){padding-right:8px}.td.ln:has(>.td-edit)>.more{position:static}}
 @media (hover:hover) and (min-width:561px){.td.ln:has(>.td-edit)>.act{position:static;width:auto;height:auto;padding:0;background:none;-webkit-mask:none;mask:none;pointer-events:auto;opacity:1}}
-/* ---- architectural seasonal & holiday editions (2026-12-27) ---- */
+/* ---- architectural seasonal & holiday editions (2026-12-27 enriched) ---- */
 html{background:var(--bg);transition:background-color .4s var(--out)}
 body{background:transparent}
-/* 1. Restrained 3%-4% paper & ink micro-tints (keeps 96% familiar contrast & readability) */
-html[data-fx="spring"]{--bg:#F8F6F0;--fx-c:#C43B35;--fx-a:#DF5246;--fx-b:#E6B04B}
-html[data-fx="firefly"]{--bg:#F2F7F4;--fx-c:var(--c-exp);--fx-a:#49B382;--fx-b:#C6D962}
-html[data-fx="autumn"]{--bg:#F8F6F1;--fx-c:var(--p1);--fx-a:#E4A436;--fx-b:#D46240}
-html[data-fx="midautumn"]{--bg:#F3F6FC;--fx-c:var(--accent);--fx-a:#E8B64C;--fx-b:#6D8BC4}
-html[data-fx="sakura"]{--bg:#F8F5F8;--fx-c:var(--c-dim);--fx-a:#F095B2;--fx-b:#8EC5A8}
-html[data-fx="xmas"],html[data-fx="snow"]{--bg:#F3F7FC;--fx-c:var(--c-exp);--fx-a:#76A5E4;--fx-b:#E5A855}
-html[data-fx="snow"]{--fx-c:var(--c-research)}
-html[data-fx="newyear"]{--bg:#F6F6FB;--fx-c:var(--accent);--fx-a:#E5B254;--fx-b:#7B83EB}
-html[data-fx="halloween"]{--bg:#F6F5FA;--fx-c:var(--c-admin);--fx-a:#9B6CE8;--fx-b:#ED8636}
+/* 1. Festive desk & sky washes (cards stay crisp & readable while surrounding desk, frosted bar & borders carry clear seasonal mood) */
+html[data-fx="spring"]{--bg:#FAF0E6;--fx-c:#C42E24;--fx-a:#E24034;--fx-b:#EAAC38;--card-line:rgba(196,46,36,.16)}
+html[data-fx="firefly"]{--bg:#E9F5EE;--fx-c:#1F7854;--fx-a:#38B67E;--fx-b:#C6DC52;--card-line:rgba(46,150,104,.16)}
+html[data-fx="autumn"]{--bg:#FBF0E0;--fx-c:#B65810;--fx-a:#EC9B26;--fx-b:#DC5632;--card-line:rgba(198,118,28,.18)}
+html[data-fx="midautumn"]{--bg:#E9EFFB;--fx-c:#AD7218;--fx-a:#F2B840;--fx-b:#486EB4;--card-line:rgba(186,138,44,.17)}
+html[data-fx="sakura"]{--bg:#FCEEF3;--fx-c:#C4456E;--fx-a:#F282A8;--fx-b:#6EC09E;--card-line:rgba(218,108,146,.17)}
+html[data-fx="xmas"]{--bg:#E8F1FC;--fx-c:#1E7552;--fx-a:#5496DC;--fx-b:#E24B4A;--card-line:rgba(72,126,190,.16)}
+html[data-fx="snow"]{--bg:#E6F0FC;--fx-c:#2864A4;--fx-a:#5E9EE6;--fx-b:#95C2F6;--card-line:rgba(74,132,198,.16)}
+html[data-fx="newyear"]{--bg:#F1EEFA;--fx-c:#AD7116;--fx-a:#ECA934;--fx-b:#6D72EC;--card-line:rgba(196,142,44,.18)}
+html[data-fx="halloween"]{--bg:#EFEAF9;--fx-c:#743EC4;--fx-a:#965CE8;--fx-b:#F48024;--card-line:rgba(136,82,216,.18)}
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"])[data-fx="spring"]{--bg:#0E0C14;--fx-c:#F28B82}
-  :root:not([data-theme="light"])[data-fx="firefly"]{--bg:#081211}
-  :root:not([data-theme="light"])[data-fx="autumn"]{--bg:#0D101B}
-  :root:not([data-theme="light"])[data-fx="halloween"]{--bg:#0B0A16}
+  :root:not([data-theme="light"])[data-fx="spring"]{--bg:#170B11;--fx-c:#FF8E82;--card-line:rgba(236,118,92,.22)}
+  :root:not([data-theme="light"])[data-fx="firefly"]{--bg:#061612;--fx-c:#72D6A4;--card-line:rgba(82,196,142,.19)}
+  :root:not([data-theme="light"])[data-fx="autumn"]{--bg:#150F0A;--fx-c:#F0B254;--card-line:rgba(238,162,68,.19)}
+  :root:not([data-theme="light"])[data-fx="midautumn"]{--bg:#071022;--fx-c:#F5C862;--card-line:rgba(240,192,92,.19)}
+  :root:not([data-theme="light"])[data-fx="sakura"]{--bg:#160C17;--fx-c:#F69EC0;--card-line:rgba(242,146,180,.19)}
+  :root:not([data-theme="light"]):is([data-fx="xmas"],[data-fx="snow"]){--bg:#071221;--card-line:rgba(136,186,246,.17)}
+  :root:not([data-theme="light"])[data-fx="newyear"]{--bg:#0B0C1E;--fx-c:#F6CD78;--card-line:rgba(236,186,92,.20)}
+  :root:not([data-theme="light"])[data-fx="halloween"]{--bg:#0F081C;--fx-c:#C49BFF;--card-line:rgba(176,118,248,.22)}
 }
-:root[data-theme="dark"][data-fx="spring"]{--bg:#0E0C14;--fx-c:#F28B82}
-:root[data-theme="dark"][data-fx="firefly"]{--bg:#081211}
-:root[data-theme="dark"][data-fx="autumn"]{--bg:#0D101B}
-:root[data-theme="dark"][data-fx="halloween"]{--bg:#0B0A16}
+:root[data-theme="dark"][data-fx="spring"]{--bg:#170B11;--fx-c:#FF8E82;--card-line:rgba(236,118,92,.22)}
+:root[data-theme="dark"][data-fx="firefly"]{--bg:#061612;--fx-c:#72D6A4;--card-line:rgba(82,196,142,.19)}
+:root[data-theme="dark"][data-fx="autumn"]{--bg:#150F0A;--fx-c:#F0B254;--card-line:rgba(238,162,68,.19)}
+:root[data-theme="dark"][data-fx="midautumn"]{--bg:#071022;--fx-c:#F5C862;--card-line:rgba(240,192,92,.19)}
+:root[data-theme="dark"][data-fx="sakura"]{--bg:#160C17;--fx-c:#F69EC0;--card-line:rgba(242,146,180,.19)}
+:root[data-theme="dark"]:is([data-fx="xmas"],[data-fx="snow"]){--bg:#071221;--card-line:rgba(136,186,246,.17)}
+:root[data-theme="dark"][data-fx="newyear"]{--bg:#0B0C1E;--fx-c:#F6CD78;--card-line:rgba(236,186,92,.20)}
+:root[data-theme="dark"][data-fx="halloween"]{--bg:#0F081C;--fx-c:#C49BFF;--card-line:rgba(176,118,248,.22)}
+html.snow-on{--glass:color-mix(in srgb,var(--bg) 78%,transparent)}
 html[data-sec="research"]{--sec-c:var(--c-research)}
 html[data-sec="exp"]{--sec-c:var(--c-exp)}
 html[data-sec="admin"]{--sec-c:var(--c-admin)}
 html[data-sec="dim"]{--sec-c:var(--c-dim)}
 html[data-sec="week"],html[data-sec="think"],html[data-sec="tl"],html[data-sec="settings"]{--sec-c:var(--accent-hi)}
-body::before{content:"";position:fixed;inset:0 0 auto 0;height:460px;pointer-events:none;z-index:-1;
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:460px;pointer-events:none;z-index:-2;
   background:radial-gradient(ellipse 82% 70% at 50% -14%,color-mix(in srgb,var(--sec-c) 15%,transparent),transparent 74%),
              radial-gradient(ellipse 52% 46% at 14% -10%,color-mix(in srgb,var(--accent-hi) 9%,transparent),transparent 70%);
   transition:background .45s var(--out),opacity .45s var(--out)}
-html.snow-on body::before{
-  background:radial-gradient(ellipse 86% 74% at 50% -12%,color-mix(in srgb,var(--sec-c) 13%,transparent),transparent 76%),
-             radial-gradient(ellipse 68% 58% at 84% -6%,color-mix(in srgb,var(--fx-a,#76A5E4) 18%,transparent),transparent 72%),
-             radial-gradient(ellipse 56% 48% at 14% -8%,color-mix(in srgb,var(--fx-b,var(--accent-hi)) 13%,transparent),transparent 70%)}
-/* Xmas warm hearth underglow at bottom of screen; Spring ultra-subtle gold-flecked Xuan paper dust */
-html[data-fx="xmas"] body::after{content:"";position:fixed;inset:auto 0 0 0;height:220px;pointer-events:none;z-index:-1;
-  background:radial-gradient(ellipse 75% 80% at 50% 115%,rgba(236,132,52,.11),transparent 72%)}
-html[data-fx="spring"] body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.45;
-  background-image:radial-gradient(circle at 18% 24%,rgba(212,162,72,.28) 1px,transparent 1.6px),radial-gradient(circle at 76% 58%,rgba(212,162,72,.22) 1.2px,transparent 1.8px),radial-gradient(circle at 44% 84%,rgba(196,62,54,.16) 1px,transparent 1.5px);
-  background-size:120px 120px,156px 156px,138px 138px}
-/* 2. Ornaments growing directly on cards: Xmas snow-drift eaves, Spring Song-brocade corners, Autumn 3D Ginkgo bookmark */
-.wk-area,.hero{position:relative}
-html:is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box:first-child,.hero){overflow:visible}
-html:is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box:first-child,.hero)::before{
-  content:"";position:absolute;left:12px;right:12px;top:-8px;height:14px;pointer-events:none;z-index:2;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 18' preserveAspectRatio='none'%3E%3Cpath d='M0,15 Q32,2 78,8 T175,5 T280,10 T395,3 T505,9 T575,5 Q592,7 600,15 Z' fill='%23FFFFFF'/%3E%3Cpath d='M2,15 Q32,3 78,8.5 T175,5.5 T280,10.5 T395,3.5 T505,9.5 T575,5.5 Q592,7.5 598,15' fill='none' stroke='%23BFD3EC' stroke-width='1.2'/%3E%3C/svg%3E") center/100% 100% no-repeat;
-  filter:drop-shadow(0 2px 2px rgba(100,136,184,.14))}
+html.snow-on body::before{height:580px;
+  background:radial-gradient(ellipse 90% 78% at 50% -14%,color-mix(in srgb,var(--fx-a,#76A5E4) 26%,transparent),transparent 76%),
+             radial-gradient(ellipse 72% 62% at 88% -4%,color-mix(in srgb,var(--fx-b,var(--accent-hi)) 22%,transparent),transparent 72%),
+             radial-gradient(ellipse 64% 54% at 12% -6%,color-mix(in srgb,var(--fx-a,#76A5E4) 18%,transparent),transparent 70%)}
+/* Ambient underglows & Xuan gold-fleck textures */
+html[data-fx="xmas"] body::after{content:"";position:fixed;inset:auto 0 0 0;height:290px;pointer-events:none;z-index:-2;
+  background:radial-gradient(ellipse 80% 85% at 50% 112%,rgba(238,124,48,.19),rgba(226,75,74,.06) 48%,transparent 74%)}
+html[data-fx="spring"] body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;opacity:.68;
+  background-image:radial-gradient(circle at 18% 24%,rgba(218,160,56,.38) 1.2px,transparent 1.9px),radial-gradient(circle at 76% 58%,rgba(218,160,56,.30) 1.4px,transparent 2.1px),radial-gradient(circle at 44% 84%,rgba(204,54,44,.22) 1.1px,transparent 1.8px),radial-gradient(ellipse 80% 50% at 50% 112%,rgba(218,72,48,.12),transparent 70%);
+  background-size:112px 112px,148px 148px,132px 132px,100% 100%}
+html[data-fx="halloween"] body::after{content:"";position:fixed;inset:auto 0 0 0;height:270px;pointer-events:none;z-index:-2;
+  background:radial-gradient(ellipse 82% 80% at 50% 112%,rgba(244,128,36,.15),rgba(150,92,232,.10) 52%,transparent 76%)}
+html[data-fx="newyear"] body::after{content:"";position:fixed;inset:auto 0 0 0;height:250px;pointer-events:none;z-index:-2;
+  background:radial-gradient(ellipse 80% 78% at 50% 115%,rgba(236,169,52,.14),rgba(109,114,236,.08) 52%,transparent 75%)}
+
+/* 2. Sculptural 3D ornaments growing directly on cards & roofs */
+.wk-area,.hero,textarea.goal{position:relative}
+html.snow-on .wk-area{overflow:visible}
+/* Xmas & Winter: thick sculpted snow-drifts + shaded snow-belly + mini corner icicles */
+html:is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box,textarea.goal,.hero){overflow:visible;position:relative}
+html:is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box,textarea.goal,.hero)::before{
+  content:"";position:absolute;left:8px;right:8px;top:-11px;height:22px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 26' preserveAspectRatio='none'%3E%3Cpath d='M0,15 Q26,2 74,7 T172,4 T278,9 T392,2.5 T502,8 T574,4 Q594,6 600,15 L595,16 L591,25 L586,16 L577,21 L573,15 Q505,18 395,14 T175,16 Q80,14 27,16 L23,24 L18,16 L11,21 L7,15 Z' fill='%23D6E6F9'/%3E%3Cpath d='M2,13.5 Q28,1.5 76,6.5 T174,3.5 T280,8.5 T394,2 T504,7.5 T575,3.5 Q593,5.5 598,13.5 Q505,15 395,11.5 T175,13.5 Q80,11.5 2,13.5 Z' fill='%23FFFFFF'/%3E%3Cpath d='M1,14.5 Q26,2 74,7 T172,4 T278,9 T392,2.5 T502,8 T574,4 Q594,6 599,14.5' fill='none' stroke='%239ABBE2' stroke-width='1.2'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  filter:drop-shadow(0 3px 4px rgba(52,92,146,.18))}
 html:is([data-fx="xmas"],[data-fx="snow"]) .wk-area[data-c="exp"]::before{transform:scaleX(-1)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]):is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box:first-child,.hero)::before{opacity:.88;filter:drop-shadow(0 2px 4px rgba(0,0,0,.45))}}
-:root[data-theme="dark"]:is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box:first-child,.hero)::before{opacity:.88;filter:drop-shadow(0 2px 4px rgba(0,0,0,.45))}
-/* Spring: delicate Song-brocade cinnabar corner brackets inside cards */
-html[data-fx="spring"] .wk-area::after{content:"";position:absolute;inset:7px;pointer-events:none;border-radius:12px;opacity:.32;
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]):is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box,textarea.goal,.hero)::before{opacity:.94;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))}}
+:root[data-theme="dark"]:is([data-fx="xmas"],[data-fx="snow"]) :is(.wk-area,#p-week aside>.box,textarea.goal,.hero)::before{opacity:.94;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))}
+/* Xmas: holly berry & pine sprig pinned to top-right of primary area cards */
+html[data-fx="xmas"] .wk-area::after{content:"";position:absolute;top:-14px;right:46px;width:40px;height:30px;pointer-events:none;z-index:4;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 32'%3E%3Cpath d='M20,16 C10,8 2,11 4,19 C9,22 16,20 20,16 Z' fill='%231F7A53' stroke='%23145237' stroke-width='1'/%3E%3Cpath d='M22,16 C32,7 41,10 39,18 C34,22 26,20 22,16 Z' fill='%23288E62' stroke='%23145237' stroke-width='1'/%3E%3Ccircle cx='21' cy='14' r='4.2' fill='%23E03B3B'/%3E%3Ccircle cx='17.5' cy='18' r='3.6' fill='%23C92A2A'/%3E%3Ccircle cx='24.8' cy='18' r='3.6' fill='%23F04E4E'/%3E%3Ccircle cx='20' cy='12.8' r='1.1' fill='%23FFF' opacity='.7'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 2px 4px rgba(20,60,40,.25))}
+/* Spring: 3D red-gold diamond Fu charm on card roof + ornate Song-brocade double corner lattice */
+html[data-fx="spring"] .wk-area::before{content:"";position:absolute;top:-14px;right:48px;width:38px;height:46px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 48'%3E%3Cline x1='20' y1='0' x2='20' y2='8' stroke='%23D49B35' stroke-width='1.8'/%3E%3Cg transform='translate(20,21) rotate(45)'%3E%3Crect x='-10.5' y='-10.5' width='21' height='21' rx='2.2' fill='%23C93329' stroke='%23F0C05A' stroke-width='1.5'/%3E%3Crect x='-8' y='-8' width='16' height='16' rx='1' fill='none' stroke='rgba(255,235,180,.55)' stroke-width='.8'/%3E%3C/g%3E%3Ctext x='20' y='25.2' text-anchor='middle' font-size='11.5' font-weight='700' fill='%23FCE39C' font-family='serif'%3E福%3C/text%3E%3Cline x1='18.2' y1='35' x2='17' y2='45' stroke='%23C93329' stroke-width='1.3'/%3E%3Cline x1='20' y1='35' x2='20' y2='47' stroke='%23E5B048' stroke-width='1.5'/%3E%3Cline x1='21.8' y1='35' x2='23' y2='45' stroke='%23C93329' stroke-width='1.3'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 4px 6px rgba(165,36,28,.26))}
+html[data-fx="spring"] .wk-area::after{content:"";position:absolute;inset:6px;pointer-events:none;border-radius:13px;opacity:.58;
   background:
-    linear-gradient(#C43B35,#C43B35) left top/11px 1.5px no-repeat,linear-gradient(#C43B35,#C43B35) left top/1.5px 11px no-repeat,
-    linear-gradient(#C43B35,#C43B35) right top/11px 1.5px no-repeat,linear-gradient(#C43B35,#C43B35) right top/1.5px 11px no-repeat,
-    linear-gradient(#C43B35,#C43B35) left bottom/11px 1.5px no-repeat,linear-gradient(#C43B35,#C43B35) left bottom/1.5px 11px no-repeat,
-    linear-gradient(#C43B35,#C43B35) right bottom/11px 1.5px no-repeat,linear-gradient(#C43B35,#C43B35) right bottom/1.5px 11px no-repeat}
-/* Autumn: 3D golden ginkgo fan-leaf bookmark tucked onto top-right of area cards */
-html[data-fx="autumn"] .wk-area{overflow:visible}
-html[data-fx="autumn"] .wk-area::after{content:"";position:absolute;top:-10px;right:56px;width:30px;height:34px;pointer-events:none;z-index:2;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'%3E%3Cpath d='M18,37 Q20,25 18,19' stroke='%23B87914' stroke-width='2.1' stroke-linecap='round' fill='none'/%3E%3Cpath d='M18,21 C4,17 2,3 14,2 L18,9.5 L22,2 C34,3 32,17 18,21 Z' fill='%23F2C14B' stroke='%23C6861A' stroke-width='1.1'/%3E%3C/svg%3E") center/contain no-repeat;
-  filter:drop-shadow(0 3px 5px rgba(140,88,12,.22));transform:rotate(8deg)}
-/* Sakura: spring jade-to-blossom progress bar & flower tip */
+    linear-gradient(#C83228,#C83228) left top/16px 1.8px no-repeat,linear-gradient(#C83228,#C83228) left top/1.8px 16px no-repeat,
+    linear-gradient(#E2A43B,#E2A43B) 4px 4px/8px 1.2px no-repeat,linear-gradient(#E2A43B,#E2A43B) 4px 4px/1.2px 8px no-repeat,
+    linear-gradient(#C83228,#C83228) right top/16px 1.8px no-repeat,linear-gradient(#C83228,#C83228) right top/1.8px 16px no-repeat,
+    linear-gradient(#C83228,#C83228) left bottom/16px 1.8px no-repeat,linear-gradient(#C83228,#C83228) left bottom/1.8px 16px no-repeat,
+    linear-gradient(#C83228,#C83228) right bottom/16px 1.8px no-repeat,linear-gradient(#C83228,#C83228) right bottom/1.8px 16px no-repeat}
+/* New Year: champagne-gold foil ribbon & 3D twin starlight ornament */
+html[data-fx="newyear"] .wk-area::before{content:"";position:absolute;left:18px;right:18px;top:-1px;height:2.5px;border-radius:99px;pointer-events:none;z-index:2;
+  background:linear-gradient(90deg,transparent,#E6AC40 22%,#FFF0B5 50%,#7B82EC 78%,transparent)}
+html[data-fx="newyear"] .wk-area::after{content:"";position:absolute;top:-14px;right:48px;width:38px;height:36px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 38'%3E%3Cpath d='M22,2 L24.8,11.2 L34,14 L24.8,16.8 L22,26 L19.2,16.8 L10,14 L19.2,11.2 Z' fill='%23F4C458' stroke='%23C68A1C' stroke-width='1'/%3E%3Cpath d='M10,19 L11.5,24 L16.5,25.5 L11.5,27 L10,32 L8.5,27 L3.5,25.5 L8.5,24 Z' fill='%23888FF2' stroke='%235D63C8' stroke-width='.9'/%3E%3Ccircle cx='31' cy='26' r='2.2' fill='%23FFE699'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 3px 6px rgba(180,128,24,.28))}
+/* Sakura: blooming 5-petal sakura blossom cluster resting on card roof + blossom progress bar */
+html[data-fx="sakura"] .wk-area::after{content:"";position:absolute;top:-13px;right:46px;width:48px;height:34px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 36'%3E%3Cg transform='translate(20,17)'%3E%3Cpath d='M0,0 C-4,-5 -5,-12 -1.2,-14.5 L0,-12.2 L1.2,-14.5 C5,-12 4,-5 0,0Z' fill='%23F6A5BF'/%3E%3Cpath d='M0,0 C-4,-5 -5,-12 -1.2,-14.5 L0,-12.2 L1.2,-14.5 C5,-12 4,-5 0,0Z' fill='%23F8B8CD' transform='rotate(72)'/%3E%3Cpath d='M0,0 C-4,-5 -5,-12 -1.2,-14.5 L0,-12.2 L1.2,-14.5 C5,-12 4,-5 0,0Z' fill='%23F497B5' transform='rotate(144)'/%3E%3Cpath d='M0,0 C-4,-5 -5,-12 -1.2,-14.5 L0,-12.2 L1.2,-14.5 C5,-12 4,-5 0,0Z' fill='%23F8B8CD' transform='rotate(216)'/%3E%3Cpath d='M0,0 C-4,-5 -5,-12 -1.2,-14.5 L0,-12.2 L1.2,-14.5 C5,-12 4,-5 0,0Z' fill='%23F6A5BF' transform='rotate(288)'/%3E%3Ccircle r='2.6' fill='%23E05D84'/%3E%3C/g%3E%3Cpath d='M36,22 C33,17 37,11 42,14 L40,16 L43,18 C40,23 38,24 36,22Z' fill='%23F495B3'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 3px 5px rgba(196,86,122,.24))}
 html[data-fx="sakura"] .plan-sum .bar{overflow:visible}
-html[data-fx="sakura"] .plan-sum .bar i{position:relative;background:linear-gradient(90deg,#6BB894,#EAA0B8);box-shadow:0 0 12px rgba(238,150,178,.42)}
-html[data-fx="sakura"] .plan-sum .bar i::after{content:"🌸";position:absolute;right:-7px;top:50%;transform:translateY(-52%);font-size:12px;line-height:1;filter:drop-shadow(0 1px 2px rgba(180,80,110,.25))}
-/* Sticky tabbar garland rail & masthead architectural stage */
+html[data-fx="sakura"] .plan-sum .bar i{position:relative;background:linear-gradient(90deg,#5EB58D,#F095B4);box-shadow:0 0 14px rgba(240,142,176,.5)}
+html[data-fx="sakura"] .plan-sum .bar i::after{content:"🌸";position:absolute;right:-8px;top:50%;transform:translateY(-52%);font-size:13.5px;line-height:1;filter:drop-shadow(0 1px 3px rgba(180,80,110,.3))}
+/* Firefly / Summer: fresh emerald bamboo leaves & glowing dewdrop bookmark */
+html[data-fx="firefly"] .wk-area::after{content:"";position:absolute;top:-12px;right:46px;width:46px;height:34px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 36'%3E%3Cpath d='M6,26 Q22,12 42,6' stroke='%23257D58' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3Cpath d='M22,15 C14,8 4,10 2,17 C10,20 17,19 22,15Z' fill='%2336A877'/%3E%3Cpath d='M28,12 C32,20 41,23 46,18 C42,11 34,10 28,12Z' fill='%232A8F64'/%3E%3Ccircle cx='17' cy='23' r='3.2' fill='%23D8F57A'/%3E%3Ccircle cx='17' cy='23' r='6' fill='%23B8EE68' opacity='.35'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 3px 5px rgba(26,96,64,.22))}
+/* Mid-Autumn: white Jade Rabbit & golden osmanthus sprig gazing at the moon */
+html[data-fx="midautumn"] .wk-area::after{content:"";position:absolute;top:-17px;right:48px;width:48px;height:38px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 40'%3E%3Ccircle cx='38' cy='15' r='3' fill='%23F5B938'/%3E%3Ccircle cx='43' cy='19' r='2.6' fill='%23F8CC58'/%3E%3Ccircle cx='35' cy='21' r='2.5' fill='%23EDA928'/%3E%3Cellipse cx='21' cy='27' rx='9.5' ry='7.5' fill='%23FFFFFF' stroke='%23C9D4E8' stroke-width='1.1'/%3E%3Ccircle cx='14' cy='20' r='5.6' fill='%23FFFFFF' stroke='%23C9D4E8' stroke-width='1.1'/%3E%3Cellipse cx='16.5' cy='10.5' rx='2.2' ry='6.2' transform='rotate(16 16.5 10.5)' fill='%23FFFFFF' stroke='%23C9D4E8' stroke-width='1'/%3E%3Cellipse cx='20.5' cy='11.5' rx='2' ry='5.6' transform='rotate(28 20.5 11.5)' fill='%23FCE2E8' stroke='%23C9D4E8' stroke-width='.9'/%3E%3Ccircle cx='11.8' cy='19' r='1.2' fill='%23D94E5A'/%3E%3Ccircle cx='31' cy='28' r='2.6' fill='%23FFFFFF' stroke='%23C9D4E8' stroke-width='1'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 3px 6px rgba(56,82,132,.22))}
+/* Autumn: larger 3D twin Golden Ginkgo Fan & Crimson Maple Leaf bookmark */
+html[data-fx="autumn"] .wk-area::after{content:"";position:absolute;top:-15px;right:46px;width:46px;height:42px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 44'%3E%3Cpath d='M30,36 L34,26 L43,25 L37,19 L41,11 L33,14 L30,6 L27,14 L20,12 L24,20 L19,26 L28,26 Z' fill='%23E25834' stroke='%23A83318' stroke-width='1' stroke-linejoin='round'/%3E%3Cpath d='M18,40 Q20,28 18,22' stroke='%23B87914' stroke-width='2.1' stroke-linecap='round' fill='none'/%3E%3Cpath d='M18,24 C3,20 1,5 13.5,4 L18,12 L22.5,4 C35,5 33,20 18,24 Z' fill='%23F6C444' stroke='%23C48214' stroke-width='1.1'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 4px 6px rgba(146,84,12,.26));transform:rotate(6deg)}
+/* Halloween: glowing carved Jack-o'-Lantern sitting on every area card roof */
+html[data-fx="halloween"] .wk-area::after{content:"";position:absolute;top:-16px;right:104px;width:34px;height:34px;pointer-events:none;z-index:3;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M17,8 Q18,3 22,4' stroke='%233E7A44' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3Cellipse cx='18' cy='21' rx='13.5' ry='10.8' fill='%23F48225' stroke='%23B64E0C' stroke-width='1.2'/%3E%3Cellipse cx='18' cy='21' rx='7.5' ry='10.6' fill='none' stroke='%23C95B10' stroke-width='.9'/%3E%3Cpolygon points='12,18 15,14.5 16.8,18.5' fill='%23FFF3A8'/%3E%3Cpolygon points='24,18 21,14.5 19.2,18.5' fill='%23FFF3A8'/%3E%3Cpath d='M11.5,23 Q18,28.5 24.5,23 Q21,25 18,24.5 Q15,25 11.5,23Z' fill='%23FFF3A8'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 3px 7px rgba(244,130,37,.38))}
+
+/* 3. Sticky tabbar garland rail, masthead panorama & window Gobo / canopy stage */
 .mast{background:transparent;position:relative}
+#fx-backdrop{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
 .tabbar{position:sticky;border-bottom-color:color-mix(in srgb,var(--ink) 7%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.32)}
+html.snow-on .tabbar{border-bottom-color:color-mix(in srgb,var(--fx-a,var(--ink)) 30%,var(--hair))}
 #fx-garland{position:absolute;left:0;right:0;top:100%;height:0;overflow:visible;pointer-events:none;z-index:29}
-#fx-garland svg{display:block;width:100%;max-width:1160px;height:30px;margin:0 auto;overflow:visible}
-@media (hover:hover){#fx-garland .fx-bulb{pointer-events:auto;cursor:pointer}}
+#fx-garland svg{display:block;width:100%;max-width:1160px;height:36px;margin:0 auto;overflow:visible}
+@media (hover:hover){#fx-garland .fx-bulb,#fx-garland [data-fx-hit]{pointer-events:auto;cursor:pointer}}
 #fx-mast-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 #fx-mast-orn{position:absolute;inset:0;max-width:1160px;margin:0 auto;pointer-events:none;z-index:2;overflow:visible}
 #fx-mast-orn [data-fx-hit]{pointer-events:auto;cursor:pointer}
-@media (max-width:680px){#fx-mast-orn .fx-wide-only{display:none}}
-/* Global Gobo shadow & interactive Easter-egg layer (never blocks clicks) */
+@media (max-width:680px){#fx-mast-orn .fx-wide-only,.fx-corner-canopy{display:none}}
+/* Global Gobo shadow, corner canopies & interactive Easter-egg layer (never blocks clicks) */
 #fx-world{position:fixed;inset:0;pointer-events:none;z-index:32;overflow:hidden}
 #fx-gobo{position:absolute;inset:0;pointer-events:none;transition:opacity .5s var(--out)}
 #fx-lantern-spot{position:absolute;inset:0;pointer-events:none}
-@keyframes goboSway{0%,100%{transform:rotate(-2.2deg) scale(1.02)}50%{transform:rotate(2.4deg) scale(1.045)}}
-@keyframes blindPulse{0%,100%{opacity:.82;transform:translateY(0)}50%{opacity:1;transform:translateY(4px)}}
-.gobo-bamboo{position:absolute;top:-24px;right:-24px;width:min(540px,78vw);height:min(420px,62vh);transform-origin:top right;animation:goboSway 6.4s ease-in-out infinite;opacity:.28}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .gobo-bamboo{opacity:.20}}
-:root[data-theme="dark"] .gobo-bamboo{opacity:.20}
-.gobo-blinds{position:absolute;top:-20px;right:0;width:min(640px,88vw);height:min(460px,68vh);animation:blindPulse 7.5s ease-in-out infinite;opacity:.24}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .gobo-blinds{opacity:.16}}
-:root[data-theme="dark"] .gobo-blinds{opacity:.16}
-#fx-cat-slot{position:fixed;width:54px;height:32px;overflow:hidden;pointer-events:none;z-index:33;display:none}
-#fx-cat-inner{width:54px;height:32px;transition:transform .3s var(--spring)}
-#fx-cat-slot.duck #fx-cat-inner{transform:translateY(27px)}
-/* Header carved seal & New Year plaque */
-.fx-seal{display:inline-flex;align-items:center;padding:2px 6px;margin-left:9px;vertical-align:3px;border-radius:3px;
-  background:#B8322B;color:#FAF4E6;border:1.5px solid #94211B;box-shadow:inset 0 0 0 1px rgba(250,244,230,.38),0 2px 6px rgba(184,50,43,.22);
-  font:700 11.5px/1.15 var(--f-display);letter-spacing:.12em;cursor:pointer;user-select:none;transition:transform .15s var(--out)}
+@keyframes goboSway{0%,100%{transform:rotate(-2deg) scale(1.01)}50%{transform:rotate(2.3deg) scale(1.04)}}
+@keyframes blindPulse{0%,100%{opacity:.85;transform:translateY(0)}50%{opacity:1;transform:translateY(5px)}}
+@keyframes lanternBreeze{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.6deg)}}
+@keyframes bulbBreath{0%,100%{opacity:.74}50%{opacity:1}}
+@keyframes spiderBob{0%,100%{transform:translateY(0)}50%{transform:translateY(9px)}}
+.fx-lantern-breeze{animation:lanternBreeze 4.6s ease-in-out infinite;transform-origin:top center}
+.fx-bulb-glow{animation:bulbBreath 2.6s ease-in-out infinite}
+.gobo-bamboo{position:absolute;top:-18px;right:-18px;width:min(560px,80vw);height:min(440px,64vh);transform-origin:top right;animation:goboSway 6.2s ease-in-out infinite;opacity:.52}
+.gobo-bamboo-l{position:absolute;top:-16px;left:-20px;width:min(320px,46vw);height:min(280px,42vh);transform-origin:top left;animation:goboSway 7.4s ease-in-out infinite reverse;opacity:.42}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) :is(.gobo-bamboo,.gobo-bamboo-l){opacity:.36}}
+:root[data-theme="dark"] :is(.gobo-bamboo,.gobo-bamboo-l){opacity:.36}
+.gobo-blinds{position:absolute;top:-16px;right:0;width:min(660px,88vw);height:min(470px,68vh);animation:blindPulse 7.2s ease-in-out infinite;opacity:.38}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .gobo-blinds{opacity:.24}}
+:root[data-theme="dark"] .gobo-blinds{opacity:.24}
+.fx-corner-r{position:absolute;top:0;right:0;pointer-events:none;transform-origin:top right;animation:goboSway 6.8s ease-in-out infinite}
+.fx-corner-l{position:absolute;top:0;left:0;pointer-events:none;transform-origin:top left;animation:goboSway 7.6s ease-in-out infinite reverse}
+#fx-cat-slot{position:fixed;width:68px;height:40px;overflow:hidden;pointer-events:none;z-index:33;display:none}
+#fx-cat-inner{width:68px;height:40px;transition:transform .3s var(--spring)}
+#fx-cat-slot.duck #fx-cat-inner{transform:translateY(34px)}
+/* Header carved seal, New Year plaque & Xmas bell tag */
+.fx-seal{display:inline-flex;align-items:center;padding:2.5px 7px;margin-left:10px;vertical-align:3px;border-radius:4px;
+  background:linear-gradient(135deg,#C93329,#A8221A);color:#FFF7E8;border:1.5px solid #8E1B14;
+  box-shadow:inset 0 0 0 1px rgba(255,238,196,.48),0 3px 9px rgba(196,46,36,.30);
+  font:700 12px/1.15 var(--f-display);letter-spacing:.12em;cursor:pointer;user-select:none;transition:transform .15s var(--out)}
+.fx-seal:hover{filter:brightness(1.06)}
 .fx-seal:active{transform:scale(.93)}
-.fx-plaque{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;margin-left:9px;vertical-align:3px;border-radius:999px;
-  background:linear-gradient(135deg,#1E2436,#2D354D);color:#F5D48E;border:1px solid rgba(229,178,84,.48);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 2px 8px rgba(15,23,42,.18);
+.fx-plaque{display:inline-flex;align-items:center;gap:5px;padding:3.5px 10px;margin-left:10px;vertical-align:3px;border-radius:999px;
+  background:linear-gradient(135deg,#1B2136,#2E3654);color:#FCE09C;border:1px solid rgba(238,186,88,.62);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 3px 10px rgba(15,23,42,.22);
   font:600 11.5px/1.1 var(--f-mono);letter-spacing:.03em;cursor:pointer;user-select:none;transition:transform .15s}
+.fx-plaque:hover{filter:brightness(1.08)}
 .fx-plaque:active{transform:scale(.95)}
 @media (max-width:480px){.fx-seal,.fx-plaque{display:none}}
 .scrolled .tabbar{box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 14px 32px -18px var(--shadow)}
@@ -892,7 +950,9 @@ html.snow-on #snow-canvas{opacity:1}
 .snow-tog{border:0;background:none;padding:1px 7px;margin-left:-2px;font:500 11.5px/1.35 var(--f-body);color:var(--muted);border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s,transform .12s}
 .snow-tog:hover{background:var(--sunk);color:var(--ink)}
 .snow-tog:active{transform:scale(.95)}
-html.snow-on .snow-tog{color:var(--fx-c,var(--c-research));background:color-mix(in srgb,var(--fx-c,var(--c-research)) 14%,transparent);font-weight:600}
+html.snow-on .snow-tog{color:var(--fx-c,var(--c-research));background:color-mix(in srgb,var(--fx-c,var(--c-research)) 16%,var(--surface));
+  border:1px solid color-mix(in srgb,var(--fx-c,var(--c-research)) 28%,transparent);padding:1.5px 9px;font-weight:600;
+  box-shadow:0 2px 8px -2px color-mix(in srgb,var(--fx-c,var(--c-research)) 24%,transparent)}
 .sub-opt{display:flex;align-items:flex-start;gap:8px 10px;flex-wrap:wrap;padding-top:8px;border-top:1px solid var(--hair)}
 .sub-opt>.small{padding-top:5px;flex:none}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
@@ -926,21 +986,29 @@ html.snow-on .snow-tog{color:var(--fx-c,var(--c-research));background:color-mix(
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <div class="update" id="update" role="status" hidden>网页有新版本 <button class="btn sm" type="button" data-act="reload">刷新</button></div>
+<div id="fx-backdrop" aria-hidden="true"></div>
 <div id="fx-world" aria-hidden="true">
   <div id="fx-gobo"></div>
   <div id="fx-lantern-spot"></div>
   <div id="fx-cat-slot"><div id="fx-cat-inner">
-    <svg width="54" height="32" viewBox="0 0 54 32">
-      <path d="M9,31 L9,9 L18,17 L36,17 L45,9 L45,31 Z" fill="#1D192B" stroke="rgba(186,148,246,.55)" stroke-width="1.1" stroke-linejoin="round"/>
-      <polygon points="11,12 11,17 16,17" fill="#E895A8" opacity=".55"/>
-      <polygon points="43,12 43,17 38,17" fill="#E895A8" opacity=".55"/>
+    <svg width="68" height="40" viewBox="0 0 68 40">
+      <path d="M12,39 L12,10 L23,20 L45,20 L56,10 L56,39 Z" fill="#1A1628" stroke="rgba(196,156,255,.68)" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="14.5,14 14.5,20 20.5,20" fill="#EE96AA" opacity=".68"/>
+      <polygon points="53.5,14 53.5,20 47.5,20" fill="#EE96AA" opacity=".68"/>
+      <line x1="3" y1="29" x2="13" y2="30.5" stroke="rgba(196,156,255,.55)" stroke-width="1" stroke-linecap="round"/>
+      <line x1="4" y1="33.5" x2="13" y2="33" stroke="rgba(196,156,255,.55)" stroke-width="1" stroke-linecap="round"/>
+      <line x1="65" y1="29" x2="55" y2="30.5" stroke="rgba(196,156,255,.55)" stroke-width="1" stroke-linecap="round"/>
+      <line x1="64" y1="33.5" x2="55" y2="33" stroke="rgba(196,156,255,.55)" stroke-width="1" stroke-linecap="round"/>
       <g id="fx-cat-eyes">
-        <ellipse class="cat-eye-bg" cx="20" cy="23.5" rx="3.5" ry="3.3" fill="#F6C453"/>
-        <circle id="fx-pupil-l" cx="20" cy="23.5" r="1.45" fill="#110E1A"/>
-        <ellipse class="cat-eye-bg" cx="34" cy="23.5" rx="3.5" ry="3.3" fill="#F6C453"/>
-        <circle id="fx-pupil-r" cx="34" cy="23.5" r="1.45" fill="#110E1A"/>
+        <ellipse class="cat-eye-bg" cx="25.5" cy="28.5" rx="4.4" ry="4.1" fill="#FFD15C"/>
+        <circle id="fx-pupil-l" cx="25.5" cy="28.5" r="1.8" fill="#110E1A"/>
+        <circle cx="24.2" cy="27.2" r=".8" fill="#FFF" opacity=".8"/>
+        <ellipse class="cat-eye-bg" cx="42.5" cy="28.5" rx="4.4" ry="4.1" fill="#FFD15C"/>
+        <circle id="fx-pupil-r" cx="42.5" cy="28.5" r="1.8" fill="#110E1A"/>
+        <circle cx="41.2" cy="27.2" r=".8" fill="#FFF" opacity=".8"/>
       </g>
-      <path d="M25.5,27.5 Q27,29 28.5,27.5" stroke="#E895A8" stroke-width="1" fill="none" stroke-linecap="round"/>
+      <polygon points="32.5,32.5 35.5,32.5 34,34.3" fill="#EE96AA"/>
+      <path d="M31,35.2 Q32.5,37 34,35.2 Q35.5,37 37,35.2" stroke="#EE96AA" stroke-width="1.1" fill="none" stroke-linecap="round"/>
     </svg>
   </div></div>
 </div>
@@ -2131,8 +2199,8 @@ const Snow=(()=>{
     return null;
   })();
 
-  let w=0,h=0,dpr=1,raf=0,bulbRaf=0,last=0,curFx='',flakes=[],bursts=[],rings=[],sprites=[],mx=-999,my=-999,mvx=0,mvy=0,duckUntil=0,blinkT=0;
-  const BULBS=Array.from({length:17},(_,i)=>({x:34+i*65.5,ang:0,vel:0,glow:0,col:['#FFD37E','#F4736A','#6FD89C','#7DC2FF','#FFA858'][i%5]}));
+  let w=0,h=0,dpr=1,raf=0,bulbRaf=0,last=0,curFx='',flakes=[],bursts=[],rings=[],sprites=[],mx=-999,my=-999,mvx=0,mvy=0,duckUntil=0,blinkT=0,nextAutoFw=0;
+  const BULBS=Array.from({length:17},(_,i)=>({x:34+i*65.5,ang:0,vel:0,glow:0,col:['#FFD36E','#F45B55','#4CD48A','#6BB8FF','#FF9A44'][i%5]}));
   const isDark=()=>U.theme==='dark'||(U.theme!=='light'&&dm.matches);
   function mode(){
     const raw=U.snow||'auto',s=raw==='on'?'xmas':raw==='heavy'?'snow':raw;
@@ -2149,10 +2217,16 @@ const Snow=(()=>{
     return NAMES[md]||'✨ 节气特装';
   }
 
-  /* ---- SVG & offscreen sprite builders (only snow crystals + falling sakura petals when shaken) ---- */
+  /* ---- Rich offscreen sprite builders for all 9 seasonal editions ---- */
   function mkCanvas(px){const c=document.createElement('canvas');c.width=c.height=Math.round(px*dpr);return c}
   function bokeh(px,stops){const c=mkCanvas(px),g=c.getContext('2d'),mid=c.width/2,R=c.width*0.45,gr=g.createRadialGradient(mid,mid,0,mid,mid,R);
     for(const [p,col] of stops)gr.addColorStop(p,col);g.fillStyle=gr;g.beginPath();g.arc(mid,mid,R,0,Math.PI*2);g.fill();return c}
+  function star4(px,fill,glow){
+    const c=mkCanvas(px),g=c.getContext('2d'),mid=c.width/2,R=c.width*0.42;
+    g.translate(mid,mid);g.shadowBlur=4*dpr;g.shadowColor=glow;g.fillStyle=fill;
+    g.beginPath();for(let i=0;i<8;i++){const r=i%2?R*0.26:R,a=i*Math.PI/4;i?g.lineTo(Math.cos(a)*r,Math.sin(a)*r):g.moveTo(Math.cos(a)*r,Math.sin(a)*r)}
+    g.closePath();g.fill();return c;
+  }
   function buildSprites(){
     if(!ctx)return;const dark=isDark(),md=mode();sprites=[];
     if(md==='xmas'||md==='snow'){
@@ -2160,35 +2234,75 @@ const Snow=(()=>{
         if(k<2){
           const c=mkCanvas(34),g=c.getContext('2d'),mid=c.width/2,R=c.width*0.38;
           g.translate(mid,mid);g.lineCap='round';g.lineJoin='round';
-          g.shadowBlur=(dark?4.5:4)*dpr;g.shadowColor=dark?'rgba(180,216,255,.5)':'rgba(98,136,188,.52)';
-          g.strokeStyle=dark?'rgba(244,249,255,.93)':'rgba(255,255,255,.98)';g.lineWidth=1.35*dpr;
+          g.shadowBlur=(dark?4.5:4.5)*dpr;g.shadowColor=dark?'rgba(180,216,255,.55)':'rgba(76,120,178,.58)';
+          g.strokeStyle=dark?'rgba(244,249,255,.95)':'rgba(255,255,255,.99)';g.lineWidth=1.4*dpr;
           for(let a=0;a<6;a++){g.save();g.rotate(a*Math.PI/3);g.beginPath();g.moveTo(0,0);g.lineTo(0,-R);
             const b1=R*0.45,s1=R*(k?0.24:0.28),b2=R*0.74,s2=R*0.17;
             g.moveTo(-s1,-b1-s1*0.65);g.lineTo(0,-b1);g.lineTo(s1,-b1-s1*0.65);
             g.moveTo(-s2,-b2-s2*0.65);g.lineTo(0,-b2);g.lineTo(s2,-b2-s2*0.65);g.stroke();g.restore()}
-          if(!dark){g.shadowBlur=0;g.strokeStyle='rgba(128,162,208,.36)';g.lineWidth=0.7*dpr;
+          if(!dark){g.shadowBlur=0;g.strokeStyle='rgba(112,152,204,.42)';g.lineWidth=0.75*dpr;
             for(let a=0;a<6;a++){g.save();g.rotate(a*Math.PI/3);g.beginPath();g.moveTo(0,0);g.lineTo(0,-R*0.92);g.stroke();g.restore()}}
           sprites.push(c);
         }else if(k===2){
-          sprites.push(bokeh(24,dark?[[0,'rgba(248,251,255,.95)'],[.5,'rgba(214,232,255,.45)'],[1,'rgba(214,232,255,0)']]:[[0,'rgba(255,255,255,.98)'],[.42,'rgba(232,241,252,.82)'],[.74,'rgba(136,168,212,.32)'],[1,'rgba(136,168,212,0)']]));
+          sprites.push(bokeh(24,dark?[[0,'rgba(248,251,255,.96)'],[.5,'rgba(214,232,255,.48)'],[1,'rgba(214,232,255,0)']]:[[0,'rgba(255,255,255,.99)'],[.44,'rgba(232,243,255,.86)'],[.76,'rgba(118,158,210,.36)'],[1,'rgba(118,158,210,0)']]));
         }else{
-          sprites.push(bokeh(24,[[0,dark?'rgba(250,224,168,.95)':'rgba(226,178,98,.88)'],[.45,dark?'rgba(228,185,118,.48)':'rgba(212,165,98,.38)'],[1,'rgba(212,165,98,0)']]));
+          sprites.push(bokeh(24,[[0,dark?'rgba(255,224,158,.96)':'rgba(236,178,84,.92)'],[.48,dark?'rgba(238,185,108,.52)':'rgba(222,162,82,.42)'],[1,'rgba(212,165,98,0)']]));
         }
       }
     }else if(md==='sakura'){
-      const pals=dark?[['#F9C5D3','#FCE8EE'],['#F4A6BC','#FAD8E2'],['#FDE0E8','#FFF5F8']]:[['#F29EB5','#FCE2EA'],['#E983A0','#FAD2DF'],['#F6B6C8','#FDF0F4']];
+      const pals=dark?[['#FAC2D2','#FDE8EE'],['#F49EB7','#FAD4E0'],['#FCD8E4','#FFF4F7']]:[['#F08CA8','#FCE0E8'],['#E67394','#FAD0DE'],['#F5A8BF','#FDECF2']];
       for(let k=0;k<3;k++){
-        const c=mkCanvas(28),g=c.getContext('2d'),mid=c.width/2,R=c.width*0.38;
-        g.translate(mid,mid);g.shadowBlur=3*dpr;g.shadowColor=dark?'rgba(246,168,192,.38)':'rgba(196,104,132,.34)';
+        const c=mkCanvas(28),g=c.getContext('2d'),mid=c.width/2,R=c.width*0.39;
+        g.translate(mid,mid);g.shadowBlur=3*dpr;g.shadowColor=dark?'rgba(246,168,192,.42)':'rgba(196,96,128,.36)';
         const lg=g.createLinearGradient(0,R,0,-R);lg.addColorStop(0,pals[k][0]);lg.addColorStop(1,pals[k][1]);
         g.fillStyle=lg;g.beginPath();g.moveTo(0,R*0.92);
         g.bezierCurveTo(-R*0.92,R*0.35,-R*0.96,-R*0.75,-R*0.22,-R*0.96);g.lineTo(0,-R*0.70);g.lineTo(R*0.22,-R*0.96);
         g.bezierCurveTo(R*0.96,-R*0.75,R*0.92,R*0.35,0,R*0.92);g.closePath();g.fill();sprites.push(c);
       }
+    }else if(md==='autumn'){
+      /* 0,1: golden ginkgo fan leaves; 2: crimson maple leaf */
+      for(const [c1,c2] of [['#E59A18','#FCE078'],['#D48012','#F6C84C']]){
+        const c=mkCanvas(32),g=c.getContext('2d'),mid=c.width/2,R=c.width*0.38;
+        g.translate(mid,mid);g.shadowBlur=3*dpr;g.shadowColor='rgba(168,98,16,.32)';
+        const lg=g.createLinearGradient(0,R,0,-R);lg.addColorStop(0,c1);lg.addColorStop(1,c2);
+        g.strokeStyle=c1;g.lineWidth=1.4*dpr;g.beginPath();g.moveTo(0,R*0.3);g.quadraticCurveTo(R*0.14,R*0.76,0,R*0.96);g.stroke();
+        g.fillStyle=lg;g.beginPath();g.moveTo(0,R*0.38);
+        g.bezierCurveTo(-R*0.95,R*0.05,-R*1.02,-R*0.75,-R*0.22,-R*0.9);g.lineTo(0,-R*0.52);g.lineTo(R*0.22,-R*0.9);
+        g.bezierCurveTo(R*1.02,-R*0.75,R*0.95,R*0.05,0,R*0.38);g.closePath();g.fill();sprites.push(c);
+      }
+      const cm=mkCanvas(32),gm=cm.getContext('2d'),mm=cm.width/2,Rm=cm.width*0.40;
+      gm.translate(mm,mm);gm.shadowBlur=3*dpr;gm.shadowColor='rgba(176,56,28,.34)';
+      gm.fillStyle='#E05532';gm.beginPath();
+      const pts=[[0,-1],[.22,-.48],[.78,-.65],[.46,-.12],[.92,.14],[.35,.32],[.44,.72],[0,.46],[-.44,.72],[-.35,.32],[-.92,.14],[-.46,-.12],[-.78,-.65],[-.22,-.48]];
+      pts.forEach(([px,py],i)=>i?gm.lineTo(px*Rm,py*Rm):gm.moveTo(px*Rm,py*Rm));gm.closePath();gm.fill();sprites.push(cm);
+    }else if(md==='midautumn'){
+      /* 0,1: 4-petal golden osmanthus blossoms; 2: moonlight bokeh */
+      for(const col of ['#F4B838','#FAD062']){
+        const c=mkCanvas(24),g=c.getContext('2d'),mid=c.width/2,R=c.width*0.34;
+        g.translate(mid,mid);g.shadowBlur=3.5*dpr;g.shadowColor='rgba(236,172,44,.45)';g.fillStyle=col;
+        for(let a=0;a<4;a++){g.save();g.rotate(a*Math.PI/2+0.4);g.beginPath();g.ellipse(0,-R*0.56,R*0.38,R*0.52,0,0,Math.PI*2);g.fill();g.restore()}
+        g.fillStyle='#D47A14';g.beginPath();g.arc(0,0,R*0.22,0,Math.PI*2);g.fill();sprites.push(c);
+      }
+      sprites.push(bokeh(22,[[0,'rgba(255,244,196,.95)'],[.5,'rgba(242,196,92,.42)'],[1,'rgba(242,196,92,0)']]));
+    }else if(md==='firefly'){
+      sprites.push(bokeh(28,[[0,dark?'rgba(236,255,168,.98)':'rgba(186,232,76,.95)'],[.36,dark?'rgba(116,236,156,.58)':'rgba(68,186,126,.52)'],[1,'rgba(68,186,126,0)']]));
+      sprites.push(bokeh(26,[[0,dark?'rgba(255,242,156,.96)':'rgba(238,196,68,.92)'],[.4,dark?'rgba(176,238,118,.48)':'rgba(128,204,96,.44)'],[1,'rgba(128,204,96,0)']]));
+    }else if(md==='spring'){
+      sprites.push(bokeh(24,[[0,'rgba(255,228,136,.96)'],[.45,'rgba(232,148,48,.52)'],[1,'rgba(232,148,48,0)']]));
+      sprites.push(bokeh(24,[[0,'rgba(255,136,112,.94)'],[.48,'rgba(208,52,42,.48)'],[1,'rgba(208,52,42,0)']]));
+      sprites.push(star4(22,dark?'#FFE28A':'#E29B24','rgba(228,156,42,.55)'));
+    }else if(md==='newyear'){
+      sprites.push(bokeh(24,[[0,'rgba(255,236,164,.96)'],[.46,'rgba(236,176,64,.48)'],[1,'rgba(236,176,64,0)']]));
+      sprites.push(bokeh(22,[[0,'rgba(196,204,255,.94)'],[.46,'rgba(116,124,238,.46)'],[1,'rgba(116,124,238,0)']]));
+      sprites.push(star4(24,dark?'#FFF0B2':'#DF9E28','rgba(236,178,68,.6)'));
+    }else if(md==='halloween'){
+      sprites.push(bokeh(26,[[0,'rgba(255,186,88,.96)'],[.45,'rgba(242,124,34,.52)'],[1,'rgba(242,124,34,0)']]));
+      sprites.push(bokeh(26,[[0,'rgba(212,172,255,.94)'],[.46,'rgba(148,88,236,.50)'],[1,'rgba(148,88,236,0)']]));
+      sprites.push(star4(22,'#FFC85C','rgba(242,134,42,.55)'));
     }
   }
 
-  /* ---- Architectural Scene, Garland, Gobo, Moon Phase & Peeking Cat ---- */
+  /* ---- Architectural Scene, Festive Under-Nav Garland, Canopy Gobo, Moon Phase & Peeking Cat ---- */
   function moonPhaseMeta(d0){
     const d=fullMoonPreview?15:(d0||15);
     const name=d===1?'朔 · 新月':d<7?'峨眉新月':d<=9?'上弦月':d<15?'盈凸月':d<=17?'满月 · 望':d<22?'亏凸月':d<=24?'下弦月':'残月';
@@ -2196,31 +2310,69 @@ const Snow=(()=>{
   }
   function moonSvg(R){
     const {d}=moonPhaseMeta(ld),dark=isDark();
-    const lit=dark?'#FFF6D6':'#F3C252',unlit=dark?'rgba(255,255,255,.08)':'rgba(180,194,216,.22)';
+    const lit=dark?'#FFF5CC':'#F5BE3E',unlit=dark?'rgba(255,255,255,.12)':'rgba(126,152,196,.22)';
     if(d>=14&&d<=16)return `<circle cx="0" cy="0" r="${R}" fill="${lit}"/>`;
-    const p=((d-1)/29.53),wax=p<0.5,f=wax?p*2:(p-0.5)*2; // f in 0..1 from new->full or full->new
+    const p=((d-1)/29.53),wax=p<0.5,f=wax?p*2:(p-0.5)*2;
     const rx=Math.max(0.5,Math.abs(Math.cos(f*Math.PI))*R).toFixed(2);
     const sweepOuter=wax?1:0,sweepTerm=wax?(f>0.5?1:0):(f<0.5?1:0);
     return `<circle cx="0" cy="0" r="${R}" fill="${unlit}"/><path d="M 0,${-R} A ${R},${R} 0 0,${sweepOuter} 0,${R} A ${rx},${R} 0 0,${sweepTerm} 0,${-R} Z" fill="${lit}"/>`;
   }
   function drawGarland(){
     const host=document.getElementById('fx-garland');if(!host)return;
-    if(mode()!=='xmas'){host.innerHTML='';return}
-    let wire='M 10,1 ';
-    for(let i=0;i<BULBS.length;i++){
-      const b=BULBS[i],nx=i<BULBS.length-1?BULBS[i+1].x:1110;
-      wire+=`Q ${((b.x+nx)/2).toFixed(1)},${10+(i%2)*3} ${nx.toFixed(1)},2 `;
-    }
-    const items=BULBS.map((b,i)=>{
-      const deg=(b.ang*44).toFixed(1),gl=Math.min(1,0.58+0.42*Math.sin(performance.now()*0.0024+i*1.15)+b.glow);
-      return `<g class="fx-bulb" data-bi="${i}" transform="translate(${b.x},3) rotate(${deg})">
-        <rect x="-2" y="-1" width="4" height="4" rx="1" fill="#526075"/>
-        <circle cx="0" cy="9" r="${(7+b.glow*4.5).toFixed(1)}" fill="${b.col}" opacity="${(gl*0.28).toFixed(2)}"/>
-        <ellipse cx="0" cy="8.5" rx="3.2" ry="4.8" fill="${b.col}" opacity="${Math.min(1,0.5+gl*0.5).toFixed(2)}"/>
-        <circle cx="-1" cy="7" r="1" fill="#FFFFFF" opacity=".65"/>
-      </g>`;
-    }).join('');
-    host.innerHTML=`<svg viewBox="0 0 1120 28" preserveAspectRatio="none"><path d="${wire}" fill="none" stroke="rgba(130,148,174,.42)" stroke-width="1.2"/>${items}</svg>`;
+    const md=mode(),dark=isDark();
+    if(md==='xmas'){
+      let wire='M 6,2 ',pine='';
+      for(let i=0;i<BULBS.length;i++){
+        const b=BULBS[i],nx=i<BULBS.length-1?BULBS[i+1].x:1114,mx0=((b.x+nx)/2).toFixed(1),my0=12+(i%2)*3;
+        wire+=`Q ${mx0},${my0} ${nx.toFixed(1)},2 `;
+        pine+=`<path d="M${b.x-22},2 Q${b.x},${9+(i%2)*2} ${b.x+26},2" stroke="${dark?'#267C58':'#1F734F'}" stroke-width="5.2" stroke-linecap="round" fill="none" opacity=".88"/>`;
+        if(i%2===0)pine+=`<circle cx="${b.x+28}" cy="4.5" r="2.5" fill="#E03B3B"/><circle cx="${b.x+32.5}" cy="5.5" r="2.1" fill="#F25252"/>`;
+      }
+      const items=BULBS.map((b,i)=>{
+        const deg=(b.ang*46).toFixed(1),boost=Math.min(1,0.72+b.glow);
+        return `<g class="fx-bulb" data-bi="${i}" transform="translate(${b.x},4) rotate(${deg})">
+          <rect x="-2.4" y="-1" width="4.8" height="4.5" rx="1.2" fill="#465568"/>
+          <circle class="fx-bulb-glow" style="animation-delay:${(i*0.23).toFixed(2)}s" cx="0" cy="10.5" r="${(9.5+b.glow*5.5).toFixed(1)}" fill="${b.col}" opacity="${(0.32+b.glow*0.24).toFixed(2)}"/>
+          <ellipse cx="0" cy="10" rx="4.1" ry="6.0" fill="${b.col}" opacity="${Math.min(1,0.78+boost*0.22).toFixed(2)}"/>
+          <circle cx="-1.3" cy="8.2" r="1.3" fill="#FFFFFF" opacity=".78"/>
+        </g>`;
+      }).join('');
+      host.innerHTML=`<svg viewBox="0 0 1120 34" preserveAspectRatio="none">${pine}<path d="${wire}" fill="none" stroke="rgba(86,112,138,.55)" stroke-width="1.3"/>${items}</svg>`;
+    }else if(md==='snow'){
+      const ics=Array.from({length:28},(_,i)=>{const x=18+i*39.8,len=10+(i*7%15);
+        return `<polygon points="${x-4.5},0 ${x+4.5},0 ${x},${len}" fill="${dark?'rgba(196,226,255,.55)':'rgba(156,198,244,.65)'}"/>
+                <polygon points="${x-2.2},0 ${x+1.2},0 ${x-0.5},${len*0.82}" fill="#FFFFFF" opacity=".82"/>`}).join('');
+      host.innerHTML=`<svg viewBox="0 0 1120 30" preserveAspectRatio="none"><path d="M0,0 L1120,0 L1120,4 Q1040,9 960,3.5 T800,5 T640,3.5 T480,5.5 T320,3.5 T160,5 T0,4 Z" fill="#FFFFFF" opacity=".92"/>${ics}</svg>`;
+    }else if(md==='spring'){
+      let cord='M 8,1 ';
+      for(let i=0;i<10;i++)cord+=`Q ${62+i*110},13 ${118+i*110},1 `;
+      const lans=Array.from({length:9},(_,i)=>{const x=118+i*110;
+        return `<g data-fx-hit="lantern" style="transform-origin:${x}px 2px" transform="translate(${x},2)">
+          <line x1="0" y1="0" x2="0" y2="5" stroke="#D49A35" stroke-width="1.4"/>
+          <ellipse cx="0" cy="11.5" rx="7.5" ry="6.4" fill="#D2382C" stroke="#F0BE52" stroke-width="1.1"/>
+          <circle cx="0" cy="11.5" r="2.4" fill="#FFF0B0" opacity=".82"/>
+          <line x1="0" y1="18" x2="0" y2="26" stroke="#E5AA3E" stroke-width="1.3"/>
+        </g>`}).join('');
+      host.innerHTML=`<svg viewBox="0 0 1120 32" preserveAspectRatio="none"><path d="${cord}" fill="none" stroke="#C93329" stroke-width="1.5" opacity=".72"/>${lans}</svg>`;
+    }else if(md==='newyear'){
+      let cord='M 10,1 ';
+      for(let i=0;i<12;i++)cord+=`Q ${55+i*92},12 ${101+i*92},1 `;
+      const stars=Array.from({length:11},(_,i)=>{const x=101+i*92,col=i%2?'#868DF2':'#F0B942';
+        return `<g data-fx-hit="star" style="transform-origin:${x}px 2px" transform="translate(${x},2)">
+          <line x1="0" y1="0" x2="0" y2="7" stroke="#D8A438" stroke-width="1.1" opacity=".75"/>
+          <path d="M0,6 L2.1,11.2 L7.2,13 L2.1,14.8 L0,20 L-2.1,14.8 L-7.2,13 L-2.1,11.2 Z" fill="${col}"/>
+        </g>`}).join('');
+      host.innerHTML=`<svg viewBox="0 0 1120 28" preserveAspectRatio="none"><path d="${cord}" fill="none" stroke="rgba(222,170,64,.62)" stroke-width="1.2" stroke-dasharray="3 2"/>${stars}</svg>`;
+    }else if(md==='halloween'){
+      let cord='M 10,1 ';
+      for(let i=0;i<10;i++)cord+=`Q ${65+i*110},13 ${120+i*110},1 `;
+      const charms=Array.from({length:9},(_,i)=>{const x=120+i*110;
+        return i%2===0
+          ?`<g transform="translate(${x},3)"><line x1="0" y1="0" x2="0" y2="5" stroke="#7E52C4" stroke-width="1.1"/><ellipse cx="0" cy="11.5" rx="6.8" ry="5.5" fill="#F28225" stroke="#B24A0A" stroke-width=".9"/><polygon points="-3,10.5 -1.4,8.5 -0.5,11" fill="#FFF2A6"/><polygon points="3,10.5 1.4,8.5 0.5,11" fill="#FFF2A6"/></g>`
+          :`<g transform="translate(${x},11)"><path d="M0,2 C-4,-3 -10,-2 -12,3 C-8,2 -5,4 0,6 C5,4 8,2 12,3 C10,-2 4,-3 0,2 Z" fill="${dark?'#B48EF8':'#392858'}"/></g>`;
+      }).join('');
+      host.innerHTML=`<svg viewBox="0 0 1120 28" preserveAspectRatio="none"><path d="${cord}" fill="none" stroke="rgba(142,92,224,.55)" stroke-width="1.2"/>${charms}</svg>`;
+    }else host.innerHTML='';
   }
   function stepBulbs(){
     if(mode()!=='xmas'||document.hidden){bulbRaf=0;return}
@@ -2236,84 +2388,191 @@ const Snow=(()=>{
     if(!el||!Motion.ok())return;
     el.animate([{transform:'rotate(0deg)'},{transform:`rotate(${deg}deg)`},{transform:`rotate(${-deg*0.7}deg)`},{transform:`rotate(${deg*0.4}deg)`},{transform:`rotate(${-deg*0.18}deg)`},{transform:'rotate(0deg)'}],{duration:1450,easing:'ease-out'});
   }
+  function sakuraFl(cx,cy,s,c1='#F497B5',c2='#FAD2DF'){
+    return `<g transform="translate(${cx},${cy}) scale(${s})"><circle r="10" fill="${c2}" opacity=".42"/>${[0,72,144,216,288].map(a=>`<path d="M0,0 C-3.4,-4.4 -4.4,-10 -1.1,-12 L0,-10 L1.1,-12 C4.4,-10 3.4,-4.4 0,0Z" fill="${c1}" transform="rotate(${a})"/>`).join('')}<circle r="2.3" fill="#DF5780"/></g>`;
+  }
   function paintDecor(){
     const md=mode(),dark=isDark();
-    const tag=document.getElementById('fx-brand-tag'),mbg=document.getElementById('fx-mast-bg'),morn=document.getElementById('fx-mast-orn'),gobo=document.getElementById('fx-gobo'),spot=document.getElementById('fx-lantern-spot'),cat=document.getElementById('fx-cat-slot');
+    const tag=document.getElementById('fx-brand-tag'),mbg=document.getElementById('fx-mast-bg'),morn=document.getElementById('fx-mast-orn'),bdrop=document.getElementById('fx-backdrop'),gobo=document.getElementById('fx-gobo'),spot=document.getElementById('fx-lantern-spot'),cat=document.getElementById('fx-cat-slot');
     if(!tag)return;
-    tag.innerHTML='';mbg.innerHTML='';morn.innerHTML='';gobo.innerHTML='';spot.style.background='none';cat.style.display='none';
+    tag.innerHTML='';mbg.innerHTML='';morn.innerHTML='';if(bdrop)bdrop.innerHTML='';gobo.innerHTML='';spot.style.background='none';cat.style.display='none';
     drawGarland();
     if(md==='off')return;
 
-    if(md==='spring'){
-      const suf=lm===1&&ld>=14?'上元':(lm===1||(lm===12&&ld>=27))?'新正':'吉年';
-      tag.innerHTML=`<button type="button" class="fx-seal" data-act="fx-seal" title="点击钤印迎福">${ganzhi}${suf}</button>`;
-      morn.innerHTML=`<div class="fx-wide-only" style="position:absolute;right:405px;top:0;display:flex;gap:14px">
-        <div data-fx-hit="lantern" style="transform-origin:top center" title="轻拨宫灯">
-          <svg width="32" height="56" viewBox="0 0 34 58"><line x1="17" y1="0" x2="17" y2="11" stroke="#B8863B" stroke-width="1.5"/><rect x="11" y="10" width="12" height="3" rx="1" fill="#8C5E1E"/><ellipse cx="17" cy="25" rx="13" ry="11.5" fill="#C93B2E" stroke="#E5B254" stroke-width="1.2"/><ellipse cx="17" cy="25" rx="6.8" ry="11" fill="none" stroke="rgba(255,228,160,.48)" stroke-width=".9"/><circle cx="17" cy="25" r="3.8" fill="rgba(255,244,185,.72)"/><rect x="11" y="36" width="12" height="3" rx="1" fill="#8C5E1E"/><line x1="15" y1="39" x2="14" y2="52" stroke="#C93B2E" stroke-width="1.2"/><line x1="17" y1="39" x2="17" y2="55" stroke="#E5B254" stroke-width="1.3"/><line x1="19" y1="39" x2="20" y2="52" stroke="#C93B2E" stroke-width="1.2"/></svg>
-        </div>
-        <div data-fx-hit="lantern" style="transform-origin:top center;margin-top:-4px" title="轻拨宫灯">
-          <svg width="26" height="46" viewBox="0 0 34 58"><line x1="17" y1="0" x2="17" y2="11" stroke="#B8863B" stroke-width="1.5"/><rect x="11" y="10" width="12" height="3" rx="1" fill="#8C5E1E"/><ellipse cx="17" cy="25" rx="13" ry="11.5" fill="#D44A3A" stroke="#E5B254" stroke-width="1.2"/><circle cx="17" cy="25" r="3.6" fill="rgba(255,244,185,.7)"/><rect x="11" y="36" width="12" height="3" rx="1" fill="#8C5E1E"/><line x1="17" y1="39" x2="17" y2="54" stroke="#E5B254" stroke-width="1.4"/></svg>
-        </div>
-      </div>`;
-    }else if(md==='newyear'){
-      const targetY=m===12?Y+1:Y;
-      let txt=`${targetY} · 新岁启封`;
-      if(m===12&&day>=30){const hrs=Math.max(1,Math.ceil((new Date(Y+1,0,1)-new Date())/36e5));txt=`距 ${Y+1} 还有 ${hrs}h`}
-      tag.innerHTML=`<button type="button" class="fx-plaque" data-act="fx-plaque" title="点击鸣放新岁礼花">✦ ${txt}</button>`;
-    }else if(md==='sakura'){
-      const fl=(cx,cy,s)=>`<g transform="translate(${cx},${cy}) scale(${s})"><circle r="9" fill="#FAD2DF" opacity=".35"/>${[0,72,144,216,288].map(a=>`<path d="M0,0 C-3,-4 -4,-9 -1,-11 L0,-9.2 L1,-11 C4,-9 3,-4 0,0Z" fill="#F39CB6" transform="rotate(${a})"/>`).join('')}<circle r="2.1" fill="#E66C8E"/></g>`;
-      morn.innerHTML=`<div class="fx-wide-only" data-fx-hit="sakura" style="position:absolute;right:370px;top:0;transform-origin:top right" title="拂过花枝落樱">
-        <svg width="150" height="68" viewBox="0 0 150 68">
-          <path d="M148,2 Q108,14 74,32 Q46,46 18,44" stroke="${dark?'#8B6F78':'#6E535B'}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-          <path d="M96,21 Q78,38 58,52" stroke="${dark?'#8B6F78':'#6E535B'}" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-          ${fl(116,14,1)}${fl(82,28,1.12)}${fl(44,43,.92)}${fl(62,50,.82)}
-          <circle cx="24" cy="43" r="3.2" fill="#F49CB6"/><circle cx="102" cy="34" r="2.6" fill="#F7B8CA"/>
+    if(md==='xmas'){
+      morn.innerHTML=`<div class="fx-wide-only" data-fx-hit="bell" style="position:absolute;right:395px;top:2px;transform-origin:top center" title="轻摇圣诞金铃">
+        <svg width="58" height="58" viewBox="0 0 60 60">
+          <path d="M30,8 C18,2 5,8 8,18 C15,21 24,16 30,10 Z" fill="#1F7A53"/><path d="M30,8 C42,2 55,8 52,18 C45,21 36,16 30,10 Z" fill="#288E62"/>
+          <g transform="translate(23,23) rotate(-14)"><path d="M-8,12 C-8,1 -5,-6 0,-6 C5,-6 8,1 8,12 L10,15 L-10,15 Z" fill="#F2BE42" stroke="#B67C14" stroke-width="1.1"/><circle cx="0" cy="16" r="2.6" fill="#C48212"/></g>
+          <g transform="translate(37,24) rotate(14)"><path d="M-7.5,11 C-7.5,1 -4.5,-5.5 0,-5.5 C4.5,-5.5 7.5,1 7.5,11 L9.5,14 L-9.5,14 Z" fill="#FAD062" stroke="#B67C14" stroke-width="1.1"/><circle cx="0" cy="15" r="2.4" fill="#C48212"/></g>
+          <circle cx="30" cy="11" r="4.2" fill="#E03838"/><circle cx="26" cy="15" r="3.5" fill="#C92828"/><circle cx="34" cy="15" r="3.5" fill="#F45050"/>
         </svg>
       </div>`;
-    }else if(md==='firefly'){
-      gobo.innerHTML=`<svg class="gobo-bamboo" viewBox="0 0 460 360">
-        <defs><filter id="fxBlurB"><feGaussianBlur stdDeviation="7"/></filter></defs>
-        <g filter="url(#fxBlurB)">
-          <polygon points="150,0 240,0 55,360 -20,360" fill="${dark?'rgba(180,235,195,.24)':'rgba(255,248,205,.85)'}"/>
-          <polygon points="295,0 390,0 205,360 120,360" fill="${dark?'rgba(180,235,195,.18)':'rgba(255,248,205,.72)'}"/>
-          <path d="M430,-10 Q335,110 250,310" stroke="${dark?'rgba(74,168,120,.55)':'rgba(32,78,54,.46)'}" stroke-width="8" fill="none"/>
-          <ellipse cx="345" cy="74" rx="54" ry="10.5" transform="rotate(-28 345 74)" fill="${dark?'rgba(74,168,120,.5)':'rgba(32,78,54,.44)'}"/>
-          <ellipse cx="312" cy="108" rx="60" ry="11" transform="rotate(15 312 108)" fill="${dark?'rgba(74,168,120,.46)':'rgba(32,78,54,.40)'}"/>
-          <ellipse cx="376" cy="128" rx="50" ry="9.5" transform="rotate(36 376 128)" fill="${dark?'rgba(74,168,120,.44)':'rgba(32,78,54,.38)'}"/>
-          <ellipse cx="278" cy="172" rx="56" ry="10" transform="rotate(-22 278 172)" fill="${dark?'rgba(74,168,120,.42)':'rgba(32,78,54,.36)'}"/>
-          <ellipse cx="318" cy="206" rx="50" ry="9.5" transform="rotate(24 318 206)" fill="${dark?'rgba(74,168,120,.38)':'rgba(32,78,54,.32)'}"/>
+      if(bdrop)bdrop.innerHTML=`<svg class="fx-corner-canopy fx-corner-r" width="240" height="160" viewBox="0 0 240 160" opacity="${dark?.78:.88}">
+        <path d="M245,-5 Q180,25 118,18 M245,10 Q192,52 145,62 M245,28 Q210,78 188,112" stroke="#1F734F" stroke-width="12" stroke-linecap="round" fill="none"/>
+        <path d="M245,-5 Q180,25 118,18 M245,10 Q192,52 145,62 M245,28 Q210,78 188,112" stroke="#2D9668" stroke-width="6" stroke-linecap="round" stroke-dasharray="6 7" fill="none"/>
+        <circle cx="176" cy="36" r="5.5" fill="#E03838"/><circle cx="184" cy="41" r="4.6" fill="#F45252"/><circle cx="172" cy="44" r="4.5" fill="#C42626"/>
+        <circle cx="212" cy="68" r="7" fill="#F4C24E"/><circle cx="152" cy="22" r="5" fill="#FFF" opacity=".85"/>
+      </svg>
+      <svg class="fx-corner-canopy fx-corner-l" width="175" height="125" viewBox="0 0 175 125" opacity="${dark?.72:.84}">
+        <path d="M-5,-5 Q55,24 108,18 M-5,14 Q45,48 82,66" stroke="#1F734F" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M-5,-5 Q55,24 108,18 M-5,14 Q45,48 82,66" stroke="#2D9668" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="5 7" fill="none"/>
+        <circle cx="52" cy="32" r="5" fill="#E03838"/><circle cx="45" cy="38" r="4.2" fill="#F45252"/>
+      </svg>`;
+    }else if(md==='snow'){
+      if(bdrop)bdrop.innerHTML=`<svg class="fx-corner-canopy" style="position:absolute;top:0;right:0" width="240" height="180" viewBox="0 0 240 180" opacity="${dark?.42:.62}">
+        <g stroke="${dark?'#A8D0FF':'#7AAAE0'}" fill="none" stroke-linecap="round">
+          <path d="M240,0 Q180,32 130,14 M240,0 Q195,58 156,74 M240,0 Q212,86 196,132" stroke-width="2.2"/>
+          <path d="M185,22 L168,8 M185,22 L166,28 M182,56 L162,52 M205,88 L188,96" stroke-width="1.5"/>
+        </g>
+      </svg>
+      <svg class="fx-corner-canopy" style="position:absolute;top:0;left:0;transform:scaleX(-1)" width="200" height="150" viewBox="0 0 240 180" opacity="${dark?.38:.56}">
+        <g stroke="${dark?'#A8D0FF':'#7AAAE0'}" fill="none" stroke-linecap="round">
+          <path d="M240,0 Q180,32 130,14 M240,0 Q195,58 156,74" stroke-width="2.2"/>
+          <path d="M185,22 L168,8 M182,56 L162,52" stroke-width="1.5"/>
         </g>
       </svg>`;
-      morn.innerHTML=`<div class="fx-wide-only" data-fx-hit="chime" style="position:absolute;right:400px;top:0;transform-origin:top center" title="清风风铃">
-        <svg width="30" height="64" viewBox="0 0 30 64">
-          <line x1="15" y1="0" x2="15" y2="10" stroke="#5B9A7D" stroke-width="1.2"/>
-          <path d="M5,23 C5,12 25,12 25,23 Z" fill="rgba(104,194,152,.36)" stroke="#4D9B78" stroke-width="1.2"/>
-          <circle cx="15" cy="23" r="2.2" fill="#3B8262"/>
-          <line x1="15" y1="25" x2="15" y2="35" stroke="#5B9A7D" stroke-width="1"/>
-          <rect x="11" y="35" width="8" height="24" rx="1.5" fill="${dark?'#203B34':'#F2FAF5'}" stroke="#5B9A7D" stroke-width="1"/>
+    }else if(md==='spring'){
+      const suf=lm===1&&ld>=14?'上元':(lm===1||(lm===12&&ld>=27))?'新正':'吉年';
+      tag.innerHTML=`<button type="button" class="fx-seal" data-act="fx-seal" title="点击钤印迎福">${ganzhi}${suf}</button>`;
+      mbg.innerHTML=`<svg width="100%" height="100%" viewBox="0 0 1200 92" preserveAspectRatio="none">
+        <path d="M0,78 Q180,42 360,68 T760,52 T1200,64 L1200,92 L0,92 Z" fill="${dark?'rgba(208,56,44,.18)':'rgba(218,68,52,.09)'}"/>
+        <circle cx="820" cy="24" r="56" fill="${dark?'rgba(238,176,68,.12)':'rgba(236,172,58,.14)'}"/>
+      </svg>`;
+      morn.innerHTML=`<div class="fx-wide-only" style="position:absolute;right:392px;top:0;display:flex;gap:12px">
+        <div class="fx-lantern-breeze"><div data-fx-hit="lantern" style="transform-origin:top center" title="轻拨大红描金宫灯">
+          <svg width="42" height="72" viewBox="0 0 38 66"><line x1="19" y1="0" x2="19" y2="11" stroke="#C68E32" stroke-width="1.8"/><rect x="12" y="10" width="14" height="3.5" rx="1.2" fill="#8C5A18"/><circle cx="19" cy="27" r="18" fill="rgba(248,182,64,.22)"/><ellipse cx="19" cy="27" rx="15" ry="13" fill="#CE3528" stroke="#F0BE54" stroke-width="1.4"/><ellipse cx="19" cy="27" rx="8" ry="12.5" fill="none" stroke="rgba(255,232,168,.58)" stroke-width="1"/><circle cx="19" cy="27" r="4.6" fill="rgba(255,244,186,.86)"/><rect x="12" y="39.5" width="14" height="3.5" rx="1.2" fill="#8C5A18"/><line x1="16.2" y1="43" x2="15" y2="59" stroke="#CE3528" stroke-width="1.4"/><line x1="19" y1="43" x2="19" y2="63" stroke="#F0BE54" stroke-width="1.6"/><line x1="21.8" y1="43" x2="23" y2="59" stroke="#CE3528" stroke-width="1.4"/></svg>
+        </div></div>
+        <div class="fx-lantern-breeze" style="animation-delay:-1.9s"><div data-fx-hit="lantern" style="transform-origin:top center;margin-top:-3px" title="轻拨宫灯">
+          <svg width="34" height="58" viewBox="0 0 38 66"><line x1="19" y1="0" x2="19" y2="11" stroke="#C68E32" stroke-width="1.8"/><rect x="12" y="10" width="14" height="3.5" rx="1.2" fill="#8C5A18"/><ellipse cx="19" cy="27" rx="14.5" ry="12.5" fill="#DC4434" stroke="#F0BE54" stroke-width="1.4"/><circle cx="19" cy="27" r="4.2" fill="rgba(255,244,186,.82)"/><rect x="12" y="39" width="14" height="3.5" rx="1.2" fill="#8C5A18"/><line x1="19" y1="42.5" x2="19" y2="60" stroke="#F0BE54" stroke-width="1.6"/></svg>
+        </div></div>
+      </div>`;
+      if(bdrop)bdrop.innerHTML=`<svg class="fx-corner-canopy fx-corner-r" width="250" height="175" viewBox="0 0 250 175" opacity="${dark?.82:.9}">
+        <path d="M255,6 Q195,28 148,54 Q118,70 92,68" stroke="${dark?'#7D544E':'#5C3A34'}" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+        <path d="M188,32 Q168,58 152,82" stroke="${dark?'#7D544E':'#5C3A34'}" stroke-width="2" fill="none" stroke-linecap="round"/>
+        ${[[206,22,1.05],[168,42,1.15],[128,62,.95],[156,76,.85],[102,67,.78]].map(([x,y,s])=>`<g transform="translate(${x},${y}) scale(${s})">${[0,72,144,216,288].map(a=>`<circle cx="0" cy="-6.2" r="4.4" fill="#E03E3E" transform="rotate(${a})"/>`).join('')}<circle r="2.6" fill="#FCE078"/></g>`).join('')}
+      </svg>`;
+    }else if(md==='newyear'){
+      const targetY=m===12?Y+1:Y;
+      let txt=`${targetY} · 新岁盛典`;
+      if(m===12&&day>=30){const hrs=Math.max(1,Math.ceil((new Date(Y+1,0,1)-new Date())/36e5));txt=`距 ${Y+1} 还有 ${hrs}h`}
+      tag.innerHTML=`<button type="button" class="fx-plaque" data-act="fx-plaque" title="点击鸣放跨年礼花">✦ ${txt}</button>`;
+      mbg.innerHTML=`<svg width="100%" height="100%" viewBox="0 0 1200 92" preserveAspectRatio="none">
+        <defs><linearGradient id="nyG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(116,122,238,.18)"/><stop offset="50%" stop-color="rgba(238,182,68,.24)"/><stop offset="100%" stop-color="rgba(116,122,238,.18)"/></linearGradient></defs>
+        <path d="M0,82 Q300,32 600,62 T1200,44 L1200,92 L0,92 Z" fill="url(#nyG)"/>
+      </svg>`;
+    }else if(md==='sakura'){
+      morn.innerHTML=`<div class="fx-wide-only" data-fx-hit="sakura" style="position:absolute;right:365px;top:0;transform-origin:top right" title="轻拂垂樱落花">
+        <svg width="195" height="84" viewBox="0 0 195 84">
+          <path d="M192,2 Q142,16 98,38 Q62,56 22,52" stroke="${dark?'#94747E':'#6B4E57'}" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+          <path d="M128,24 Q104,46 78,64" stroke="${dark?'#94747E':'#6B4E57'}" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          ${sakuraFl(154,15,1.08)}${sakuraFl(116,30,1.2,'#F28AA9','#FCE2EA')}${sakuraFl(78,46,1.02)}${sakuraFl(94,58,.9)}${sakuraFl(44,50,.96,'#F5A3BC','#FDEAF0')}
+          <circle cx="26" cy="51" r="3.6" fill="#F294B2"/><circle cx="136" cy="40" r="3" fill="#F8B8CB"/>
         </svg>
       </div>`;
+      if(bdrop)bdrop.innerHTML=`<svg class="fx-corner-canopy fx-corner-r" width="330" height="190" viewBox="0 0 330 190" opacity="${dark?.82:.92}">
+        <path d="M335,4 Q255,28 188,68 Q138,98 86,96" stroke="${dark?'#8E6E78':'#6B4E57'}" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+        <path d="M262,32 Q226,74 196,118" stroke="${dark?'#8E6E78':'#6B4E57'}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <path d="M335,46 Q285,84 248,142" stroke="${dark?'#8E6E78':'#6B4E57'}" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        ${sakuraFl(292,24,1.28)}${sakuraFl(246,44,1.35,'#F288A8','#FCE0E9')}${sakuraFl(198,66,1.18)}${sakuraFl(148,86,1.1)}${sakuraFl(222,94,1.08,'#F6A4BE','#FDECF2')}${sakuraFl(276,96,1.22)}${sakuraFl(256,132,1.02)}${sakuraFl(104,95,.92)}
+      </svg>
+      <svg class="fx-corner-canopy fx-corner-l" width="215" height="130" viewBox="0 0 215 130" opacity="${dark?.76:.88}">
+        <path d="M-5,6 Q58,24 114,56 Q146,74 176,72" stroke="${dark?'#8E6E78':'#6B4E57'}" stroke-width="3" fill="none" stroke-linecap="round"/>
+        ${sakuraFl(36,20,1.18)}${sakuraFl(82,38,1.25,'#F288A8','#FCE0E9')}${sakuraFl(128,58,1.06)}${sakuraFl(162,70,.88)}
+      </svg>`;
+    }else if(md==='firefly'){
+      const leafCol=dark?'rgba(72,188,132,.56)':'rgba(32,108,72,.44)',beamCol=dark?'rgba(176,242,196,.20)':'rgba(255,244,176,.78)';
+      gobo.innerHTML=`<svg class="gobo-bamboo" viewBox="0 0 480 370">
+        <defs><filter id="fxBlurBeam"><feGaussianBlur stdDeviation="8"/></filter><filter id="fxBlurLeaf"><feGaussianBlur stdDeviation="1.6"/></filter></defs>
+        <g filter="url(#fxBlurBeam)">
+          <polygon points="145,0 245,0 50,370 -30,370" fill="${beamCol}"/>
+          <polygon points="290,0 398,0 198,370 108,370" fill="${beamCol}"/>
+        </g>
+        <g filter="url(#fxBlurLeaf)" fill="${leafCol}">
+          <path d="M455,-10 Q355,112 262,320" stroke="${leafCol}" stroke-width="6.5" fill="none"/>
+          <path d="M485,35 Q398,145 330,310" stroke="${leafCol}" stroke-width="4.8" fill="none"/>
+          <ellipse cx="365" cy="68" rx="56" ry="10.5" transform="rotate(-26 365 68)"/>
+          <ellipse cx="326" cy="104" rx="62" ry="11" transform="rotate(14 326 104)"/>
+          <ellipse cx="394" cy="124" rx="52" ry="9.5" transform="rotate(34 394 124)"/>
+          <ellipse cx="292" cy="168" rx="58" ry="10.5" transform="rotate(-20 292 168)"/>
+          <ellipse cx="338" cy="204" rx="52" ry="9.5" transform="rotate(24 338 204)"/>
+          <ellipse cx="416" cy="192" rx="48" ry="9" transform="rotate(-18 416 192)"/>
+          <ellipse cx="272" cy="244" rx="46" ry="8.5" transform="rotate(12 272 244)"/>
+        </g>
+      </svg>
+      <svg class="gobo-bamboo-l fx-corner-canopy" viewBox="0 0 280 240">
+        <g fill="${leafCol}">
+          <path d="M-10,-10 Q68,78 136,200" stroke="${leafCol}" stroke-width="5.2" fill="none"/>
+          <ellipse cx="64" cy="54" rx="46" ry="9" transform="rotate(24 64 54)"/>
+          <ellipse cx="98" cy="92" rx="50" ry="9.5" transform="rotate(-16 98 92)"/>
+          <ellipse cx="76" cy="132" rx="44" ry="8.5" transform="rotate(30 76 132)"/>
+        </g>
+      </svg>`;
+      morn.innerHTML=`<div class="fx-wide-only fx-lantern-breeze" style="position:absolute;right:398px;top:0"><div data-fx-hit="chime" style="transform-origin:top center" title="清风玻璃风铃">
+        <svg width="38" height="76" viewBox="0 0 38 76">
+          <line x1="19" y1="0" x2="19" y2="11" stroke="#4D9B78" stroke-width="1.4"/>
+          <path d="M6,27 C6,13 32,13 32,27 Z" fill="rgba(96,202,154,.42)" stroke="#3D946E" stroke-width="1.3"/>
+          <path d="M10,24 Q19,21 28,24" stroke="rgba(255,255,255,.65)" stroke-width="1" fill="none"/>
+          <circle cx="19" cy="27" r="2.6" fill="#2E7A59"/>
+          <line x1="19" y1="29.5" x2="19" y2="41" stroke="#4D9B78" stroke-width="1.1"/>
+          <rect x="13.5" y="41" width="11" height="30" rx="2" fill="${dark?'#18382F':'#F5FCF8'}" stroke="#4D9B78" stroke-width="1.1"/>
+          <text x="19" y="59" text-anchor="middle" font-size="8.5" font-weight="700" fill="${dark?'#8CE2B8':'#287654'}" font-family="serif">夏安</text>
+        </svg>
+      </div></div>`;
     }else if(md==='midautumn'){
-      const c1=dark?'rgba(72,102,152,.34)':'rgba(76,104,148,.13)',c2=dark?'rgba(46,72,116,.48)':'rgba(54,80,124,.18)';
+      const c0=dark?'rgba(96,134,196,.24)':'rgba(96,130,186,.18)',c1=dark?'rgba(66,98,154,.42)':'rgba(68,98,152,.24)',c2=dark?'rgba(40,68,118,.58)':'rgba(46,74,126,.32)';
       mbg.innerHTML=`<svg width="100%" height="100%" viewBox="0 0 1200 92" preserveAspectRatio="none">
-        <path d="M0,74 Q165,24 345,58 T720,42 T1060,54 L1200,34 L1200,92 L0,92 Z" fill="${c1}"/>
+        <path d="M0,62 Q210,16 420,48 T840,28 T1200,42 L1200,92 L0,92 Z" fill="${c0}"/>
+        <path d="M0,74 Q165,26 345,58 T720,40 T1060,52 L1200,34 L1200,92 L0,92 Z" fill="${c1}"/>
         <path d="M0,84 Q240,48 470,72 T915,52 T1200,68 L1200,92 L0,92 Z" fill="${c2}"/>
       </svg>`;
       const meta=moonPhaseMeta(ld);
-      morn.innerHTML=`<div class="fx-wide-only" data-act="fx-moon" data-fx-hit="moon" style="position:absolute;right:405px;top:10px" title="今晚月相：${meta.name}（点击切换满月玉盘预览）">
-        <svg width="46" height="46" viewBox="-23 -23 46 46">
-          <circle cx="0" cy="0" r="21" fill="${dark?'rgba(248,214,128,.16)':'rgba(242,192,86,.20)'}"/>
-          ${moonSvg(12.5)}
+      morn.innerHTML=`<div class="fx-wide-only" data-act="fx-moon" data-fx-hit="moon" style="position:absolute;right:392px;top:4px" title="今晚月相：${meta.name}（点击切换满月玉盘预览）">
+        <svg width="66" height="62" viewBox="-33 -31 66 62">
+          <circle cx="0" cy="0" r="27" fill="${dark?'rgba(252,216,120,.20)':'rgba(246,192,72,.26)'}"/>
+          <circle cx="0" cy="0" r="20" fill="${dark?'rgba(255,232,156,.26)':'rgba(248,204,96,.32)'}"/>
+          ${moonSvg(15.2)}
+          <path d="M-26,11 Q-12,6 -2,10 T24,9" stroke="${dark?'rgba(255,244,208,.45)':'rgba(255,255,255,.82)'}" stroke-width="3.2" stroke-linecap="round" fill="none"/>
         </svg>
       </div>`;
+      if(bdrop)bdrop.innerHTML=`<svg class="fx-corner-canopy fx-corner-r" width="260" height="165" viewBox="0 0 260 165" opacity="${dark?.85:.92}">
+        <path d="M265,8 Q198,28 142,58 Q108,76 78,74" stroke="${dark?'#786448':'#5E4A32'}" stroke-width="3" fill="none" stroke-linecap="round"/>
+        ${[[216,24],[182,38],[154,54],[122,68],[196,62],[166,76],[94,73]].map(([x,y])=>`<g transform="translate(${x},${y})"><ellipse cx="-8" cy="2" rx="10" ry="4.5" transform="rotate(-24 -8 2)" fill="#2F7D55"/><circle cx="0" cy="0" r="3.4" fill="#F6BE3B"/><circle cx="5" cy="3" r="3" fill="#FAD266"/><circle cx="-2" cy="5" r="2.8" fill="#EA9E20"/></g>`).join('')}
+      </svg>`;
     }else if(md==='autumn'){
-      gobo.innerHTML=`<svg class="gobo-blinds" viewBox="0 0 560 400">
-        <defs><filter id="fxBlurA"><feGaussianBlur stdDeviation="8"/></filter></defs>
-        <g filter="url(#fxBlurA)" fill="${dark?'rgba(240,178,76,.26)':'rgba(244,186,84,.48)'}">
-          ${[0,1,2,3,4,5].map(i=>`<polygon points="${180+i*58},0 ${216+i*58},0 ${40+i*58},380 ${4+i*58},380"/>`).join('')}
+      gobo.innerHTML=`<svg class="gobo-blinds" viewBox="0 0 580 410">
+        <defs><filter id="fxBlurA"><feGaussianBlur stdDeviation="5.5"/></filter></defs>
+        <g filter="url(#fxBlurA)" fill="${dark?'rgba(244,178,72,.30)':'rgba(246,182,72,.58)'}">
+          ${[0,1,2,3,4,5].map(i=>`<polygon points="${175+i*60},0 ${215+i*60},0 ${38+i*60},390 ${-2+i*60},390"/>`).join('')}
         </g>
       </svg>`;
+      if(bdrop)bdrop.innerHTML=`<svg class="fx-corner-canopy fx-corner-r" width="285" height="175" viewBox="0 0 285 175" opacity="${dark?.82:.92}">
+        <path d="M290,6 Q216,28 154,62 Q112,82 76,80" stroke="#6E4726" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+        <path d="M216,32 Q188,68 166,104" stroke="#6E4726" stroke-width="2" fill="none" stroke-linecap="round"/>
+        ${[[242,24,1.15,15],[188,46,1.22,-18],[138,68,1.05,22],[176,88,.95,-12]].map(([x,y,s,rot])=>`<g transform="translate(${x},${y}) rotate(${rot}) scale(${s})"><path d="M0,12 C-14,8 -16,-6 -4,-7 L0,0 L4,-7 C16,-6 14,8 0,12 Z" fill="#F6C442" stroke="#C88214" stroke-width=".9"/></g>`).join('')}
+        ${[[214,62,1.05],[158,36,.95],[102,78,.9]].map(([x,y,s])=>`<g transform="translate(${x},${y}) scale(${s})"><path d="M0,13 L3,5 L11,4 L6,-1 L9,-8 L2,-5 L0,-12 L-2,-5 L-9,-8 L-6,-1 L-11,4 L-3,5 Z" fill="#E25632"/></g>`).join('')}
+      </svg>`;
     }else if(md==='halloween'){
+      const webCol=dark?'rgba(208,184,255,.34)':'rgba(116,82,184,.28)';
+      if(bdrop)bdrop.innerHTML=`<svg class="fx-corner-canopy" style="position:absolute;top:0;left:0" width="190" height="190" viewBox="0 0 190 190">
+        <g stroke="${webCol}" stroke-width="1.2" fill="none">
+          <line x1="0" y1="0" x2="180" y2="28"/><line x1="0" y1="0" x2="152" y2="88"/><line x1="0" y1="0" x2="96" y2="148"/><line x1="0" y1="0" x2="32" y2="180"/>
+          <path d="M46,7 Q42,24 38,24 Q28,36 24,38 Q14,44 8,46"/>
+          <path d="M92,14 Q84,42 78,45 Q60,68 50,76 Q28,88 16,92"/>
+          <path d="M142,22 Q126,64 118,70 Q92,102 74,114 Q44,132 25,140"/>
+          <line x1="78" y1="45" x2="78" y2="96" stroke-dasharray="2 2"/>
+        </g>
+        <g style="animation:spiderBob 3.8s ease-in-out infinite" transform="translate(78,100)">
+          <circle cx="0" cy="0" r="4.2" fill="${dark?'#D4B6FF':'#2B1E42'}"/>
+          <circle cx="-1.4" cy="-0.5" r=".9" fill="#FFB84D"/><circle cx="1.4" cy="-0.5" r=".9" fill="#FFB84D"/>
+        </g>
+      </svg>
+      <svg class="fx-corner-canopy" style="position:absolute;top:0;right:0;transform:scaleX(-1)" width="170" height="170" viewBox="0 0 190 190">
+        <g stroke="${webCol}" stroke-width="1.2" fill="none">
+          <line x1="0" y1="0" x2="180" y2="28"/><line x1="0" y1="0" x2="152" y2="88"/><line x1="0" y1="0" x2="96" y2="148"/><line x1="0" y1="0" x2="32" y2="180"/>
+          <path d="M52,8 Q46,28 40,28 Q30,40 24,42 Q14,48 9,50"/><path d="M112,17 Q100,50 92,54 Q72,80 58,90 Q34,104 20,110"/>
+        </g>
+      </svg>`;
       layout();
     }
   }
@@ -2325,32 +2584,62 @@ const Snow=(()=>{
     const card=panel&&panel.querySelector('.wk-area,.box,.it');
     const tb=document.querySelector('.tabbar');
     if(!card){cat.style.display='none';return}
-    const r=card.getBoundingClientRect(),topLim=tb?tb.getBoundingClientRect().bottom+26:60;
-    if(r.width<140||r.top<topLim||r.top>innerHeight-40){cat.style.display='none';return}
+    const r=card.getBoundingClientRect(),topLim=tb?tb.getBoundingClientRect().bottom+28:60;
+    if(r.width<160||r.top<topLim||r.top>innerHeight-40){cat.style.display='none';return}
     cat.style.display='block';
-    cat.style.left=Math.round(r.right-74)+'px';
-    cat.style.top=Math.round(r.top-31)+'px';
+    cat.style.left=Math.round(r.right-96)+'px';
+    cat.style.top=Math.round(r.top-39)+'px';
   }
 
-  /* ---- Localized Tactile Bursts & Gentle Ambient Canvas ---- */
-  function spawnSnow(init){
-    const dense=mode()==='snow',W=w||innerWidth,H=h||innerHeight;
-    const z=0.26+Math.pow(Math.random(),1.18)*0.74,r=Math.random();
-    const kind=z>0.52&&r<0.30?(r<0.15?0:1):(r>0.87?3:2);
-    const sz=kind<2?(12+z*12.5):(4.2+z*8);
-    return {x:Math.random()*W,y:init?Math.random()*H:-sz-Math.random()*44,z,kind,sz,
-      vy:(0.4+z*0.95)*(dense?1.18:0.88),vx:(Math.random()-.5)*0.32,dx:0,dy:0,
-      ph:Math.random()*6.28,fq:0.00075+Math.random()*0.0009,sw:0.3+z*0.58,
-      ang:Math.random()*6.28,spin:(Math.random()-.5)*0.015,flip:0,op:kind<2?(0.66+z*0.3):(0.52+z*0.42),temp:false};
+  /* ---- Localized Tactile Bursts & Thematic Ambient Canvas ---- */
+  function spawnAmbient(init){
+    const md=mode(),W=w||innerWidth,H=h||innerHeight;
+    const z=0.28+Math.pow(Math.random(),1.15)*0.72,r=Math.random();
+    if(md==='xmas'||md==='snow'){
+      const dense=md==='snow',kind=z>0.50&&r<0.32?(r<0.16?0:1):(r>0.84?3:2),sz=kind<2?(12.5+z*13):(4.5+z*8.5);
+      return {x:Math.random()*W,y:init?Math.random()*H:-sz-Math.random()*44,z,kind,sz,
+        vy:(0.42+z*0.98)*(dense?1.18:0.92),vx:(Math.random()-.5)*0.34,dx:0,dy:0,
+        ph:Math.random()*6.28,fq:0.00075+Math.random()*0.0009,sw:0.32+z*0.58,
+        ang:Math.random()*6.28,spin:(Math.random()-.5)*0.015,flip:0,op:kind<2?(0.68+z*0.3):(0.54+z*0.42),mode:'fall',temp:false};
+    }
+    if(md==='sakura'){
+      const kind=(Math.random()*3)|0,sz=10.5+z*9.5;
+      return {x:Math.random()*W,y:init?Math.random()*H:-sz-Math.random()*40,z,kind,sz,
+        vy:0.46+z*0.72,vx:0.32+z*0.48,dx:0,dy:0,ph:Math.random()*6.28,fq:0.001+Math.random()*0.0009,sw:0.48+z*0.62,
+        ang:Math.random()*6.28,spin:(Math.random()-.5)*0.024,flip:0.002+Math.random()*0.0018,op:0.68+z*0.28,mode:'fall',temp:false};
+    }
+    if(md==='autumn'){
+      const kind=r<0.68?(r<0.34?0:1):2,sz=13+z*11;
+      return {x:Math.random()*W,y:init?Math.random()*H:-sz-Math.random()*45,z,kind,sz,
+        vy:0.42+z*0.68,vx:0.26+z*0.42,dx:0,dy:0,ph:Math.random()*6.28,fq:0.00085+Math.random()*0.0008,sw:0.52+z*0.68,
+        ang:Math.random()*6.28,spin:(Math.random()-.5)*0.022,flip:0.0018+Math.random()*0.0016,op:0.72+z*0.25,mode:'fall',temp:false};
+    }
+    if(md==='midautumn'){
+      const kind=r<0.74?(r<0.37?0:1):2,sz=kind<2?(9+z*7.5):(6+z*7);
+      return {x:Math.random()*W,y:init?Math.random()*H:-sz-Math.random()*36,z,kind,sz,
+        vy:0.34+z*0.56,vx:0.18+z*0.32,dx:0,dy:0,ph:Math.random()*6.28,fq:0.0009+Math.random()*0.0008,sw:0.38+z*0.52,
+        ang:Math.random()*6.28,spin:(Math.random()-.5)*0.02,flip:kind<2?0.0016:0,op:0.68+z*0.28,mode:'fall',temp:false};
+    }
+    if(md==='firefly'){
+      const kind=r<0.65?0:1,sz=8+z*11;
+      return {x:Math.random()*W,y:Math.random()*H,z,kind,sz,
+        vy:(Math.random()-.5)*0.26,vx:(Math.random()-.5)*0.32,dx:0,dy:0,ph:Math.random()*6.28,fq:0.0011+Math.random()*0.001,sw:0.42+z*0.55,
+        ang:0,spin:0,flip:0,op:0.62+z*0.36,mode:'wander',temp:false};
+    }
+    /* spring, newyear, halloween: rising lantern embers, champagne starlight bubbles, or Halloween wisps */
+    const kind=r<0.42?0:r<0.78?1:2,sz=kind===2?(9+z*8):(6.5+z*9.5);
+    return {x:Math.random()*W,y:init?Math.random()*H:H+sz+Math.random()*40,z,kind,sz,
+      vy:-(0.32+z*0.64),vx:(Math.random()-.5)*0.24,dx:0,dy:0,ph:Math.random()*6.28,fq:0.0009+Math.random()*0.0009,sw:0.32+z*0.48,
+      ang:Math.random()*6.28,spin:kind===2?(Math.random()-.5)*0.02:0,flip:0,op:0.56+z*0.38,mode:'rise',temp:false};
   }
   function dropSakura(x0,y0,cnt){
     ensureCanvas();if(!sprites.length)buildSprites();
     for(let i=0;i<cnt;i++){
       const z=0.45+Math.random()*0.55;
-      flakes.push({x:x0+(Math.random()-.5)*46,y:y0+(Math.random()-.5)*18,z,kind:i%3,sz:10+z*9,
-        vy:0.65+z*0.85,vx:0.45+Math.random()*0.75,dx:(Math.random()-.5)*1.4,dy:0.4+Math.random()*0.6,
+      flakes.push({x:x0+(Math.random()-.5)*52,y:y0+(Math.random()-.5)*20,z,kind:i%3,sz:10.5+z*9.5,
+        vy:0.68+z*0.88,vx:0.48+Math.random()*0.78,dx:(Math.random()-.5)*1.5,dy:0.4+Math.random()*0.6,
         ph:Math.random()*6.28,fq:0.0012+Math.random()*0.001,sw:0.55+z*0.6,
-        ang:Math.random()*6.28,spin:(Math.random()-.5)*0.03,flip:0.0024+Math.random()*0.002,op:0.88,temp:true});
+        ang:Math.random()*6.28,spin:(Math.random()-.5)*0.03,flip:0.0024+Math.random()*0.002,op:0.9,mode:'fall',temp:true});
     }
     wake();
   }
@@ -2359,40 +2648,40 @@ const Snow=(()=>{
     const pal=pals[(Math.random()*pals.length)|0],sparks=[];
     for(let i=0;i<cnt;i++){
       const ring2=cnt>32&&i%2===0,a=(i/cnt)*Math.PI*2+(Math.random()-.5)*0.14;
-      const sp=(ring2?2.4:1.3)+Math.random()*(ring2?2.6:1.8);
-      sparks.push({x:cx,y:cy,px:cx,py:cy,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-0.45,life:0,max:34+((Math.random()*22)|0),
-        col:pal[i%pal.length],lw:(ring2?1.6:1.1)+Math.random()*0.9,tw:Math.random()*6.28});
+      const sp=(ring2?2.5:1.35)+Math.random()*(ring2?2.7:1.85);
+      sparks.push({x:cx,y:cy,px:cx,py:cy,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-0.48,life:0,max:36+((Math.random()*22)|0),
+        col:pal[i%pal.length],lw:(ring2?1.7:1.15)+Math.random()*0.9,tw:Math.random()*6.28});
     }
     bursts.push(sparks);
-    if(ringCol)rings.push({x:cx,y:cy,r:4,maxR:cnt>32?44:28,life:0,max:26,col:ringCol});
+    if(ringCol)rings.push({x:cx,y:cy,r:4,maxR:cnt>32?48:30,life:0,max:28,col:ringCol});
     wake();
   }
   function celebrate(el,isFocus){
     const md=mode();if(md==='off'||!el||!Motion.ok())return;
     const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dark=isDark();
-    if(md==='sakura'){dropSakura(cx,cy,isFocus?9:5);return}
-    const n=md==='newyear'?(isFocus?46:26):(isFocus?30:18);
-    const pals=md==='spring'?[['#C93B2E','#E6AE3E','#F7D47C','#A8261E']]
+    if(md==='sakura'){dropSakura(cx,cy,isFocus?11:6);return}
+    const n=md==='newyear'?(isFocus?48:28):(isFocus?32:20);
+    const pals=md==='spring'?[['#C93B2E','#E6AE3E','#F7D47C','#FF6B5B']]
       :md==='firefly'?[['#52B788','#C7E86B','#E6B84C']]
       :md==='halloween'?[['#F08A38','#A876F5','#FFD87A']]
       :md==='xmas'||md==='snow'?[['#7CC2FF','#F3CE8E','#6FD89C','#F4736A']]
       :dark?[['#F7D98A','#FFF2C6','#F29AA8','#8CC4FF']]:[['#C88418','#E5A938','#CC4C66','#457FD6']];
-    const ringCol=md==='spring'?'rgba(201,59,46,.45)':(isFocus?'rgba(228,185,118,.5)':null);
+    const ringCol=md==='spring'?'rgba(201,59,46,.48)':(isFocus?'rgba(228,185,118,.52)':null);
     burstAt(cx,cy,pals,n,ringCol);
   }
   function tapSeal(){
     const el=document.querySelector('.fx-seal');
-    if(el&&Motion.ok())el.animate([{transform:'scale(1)'},{transform:'scale(.88)'},{transform:'scale(1.06)'},{transform:'scale(1)'}],{duration:340,easing:'ease-out'});
-    if(el){const r=el.getBoundingClientRect();burstAt(r.left+r.width/2,r.top+r.height/2,[['#C93B2E','#E6AE3E','#F7D47C']],26,'rgba(201,59,46,.45)')}
+    if(el&&Motion.ok())el.animate([{transform:'scale(1)'},{transform:'scale(.88)'},{transform:'scale(1.07)'},{transform:'scale(1)'}],{duration:340,easing:'ease-out'});
+    if(el){const r=el.getBoundingClientRect();burstAt(r.left+r.width/2,r.top+r.height/2,[['#C93B2E','#E6AE3E','#F7D47C']],30,'rgba(201,59,46,.5)')}
     toast(BLESS[blessIdx++%BLESS.length]);
   }
   function tapPlaque(){
     const el=document.querySelector('.fx-plaque');
     const r=el?el.getBoundingClientRect():{left:innerWidth*0.3,top:60,width:80,height:24};
     const dark=isDark(),pals=dark?[['#F7D98A','#FFF2C6','#F29AA8','#8CC4FF']]:[['#C88418','#E5A938','#CC4C66','#457FD6']];
-    burstAt(r.left+r.width/2,r.top+r.height/2+10,pals,42,'rgba(228,185,118,.5)');
-    setTimeout(()=>burstAt(innerWidth*0.62,84,pals,38,'rgba(228,185,118,.4)'),240);
-    toast('🎆 新岁启封！勾选完成任务时也会在指尖绽放礼花');
+    burstAt(r.left+r.width/2,r.top+r.height/2+10,pals,44,'rgba(228,185,118,.52)');
+    setTimeout(()=>burstAt(innerWidth*0.64,86,pals,40,'rgba(228,185,118,.44)'),230);
+    toast('🎆 新岁盛典！天际定时绽放礼花，勾选任务时也会在指尖炸开');
   }
   function tapMoon(){
     fullMoonPreview=!fullMoonPreview;paintDecor();
@@ -2406,56 +2695,76 @@ const Snow=(()=>{
     if(w!==nw||h!==nh||dpr!==nd){dpr=nd;w=nw;h=nh;cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);buildSprites()}
   }
   function wake(){if(!raf&&!document.hidden&&cv){last=0;raf=requestAnimationFrame(tick)}}
-  function wantSnow(md){
-    if(md!=='xmas'&&md!=='snow')return 0;
+  function wantParticles(md){
+    if(md==='off')return 0;
     const mob=w<600;
-    if(md==='xmas')return mob?42:Math.min(105,Math.max(68,Math.round((w*h)/18000)));
-    return mob?130:Math.min(310,Math.max(220,Math.round((w*h)/6600)));
+    if(md==='xmas')return mob?52:Math.min(132,Math.max(86,Math.round((w*h)/14500)));
+    if(md==='snow')return mob?135:Math.min(320,Math.max(225,Math.round((w*h)/6400)));
+    if(md==='sakura'||md==='firefly')return mob?16:28;
+    if(md==='autumn')return mob?13:22;
+    return mob?15:26;
   }
   function resetScene(){
     const md=mode();curFx=md;flakes=[];bursts=[];rings=[];
     if(!cv||md==='off'){if(ctx&&w)ctx.clearRect(0,0,cv.width,cv.height);return}
     ensureCanvas();buildSprites();
-    const want=wantSnow(md);
-    for(let i=0;i<want;i++)flakes.push(spawnSnow(true));
-    if(want>0)wake();else if(ctx)ctx.clearRect(0,0,cv.width,cv.height);
+    const want=wantParticles(md);
+    for(let i=0;i<want;i++)flakes.push(spawnAmbient(true));
+    if(md==='newyear'&&!rm.matches)nextAutoFw=performance.now()+420;
+    if(want>0||md==='newyear')wake();else if(ctx)ctx.clearRect(0,0,cv.width,cv.height);
   }
   function resize(){
     if(!cv||!active())return;
     ensureCanvas();layout();drawGarland();
-    const want=wantSnow(mode());
-    if(want>0){while(flakes.length<want)flakes.push(spawnSnow(true));if(flakes.length>want)flakes.length=want}
+    const want=wantParticles(mode());
+    while(flakes.length<want)flakes.push(spawnAmbient(true));
+    if(flakes.length>want)flakes.length=want;
   }
   function tick(t){
     const md=mode();if(md==='off'||document.hidden){raf=0;return}
     const dt=last?Math.min(2.2,(t-last)/16.67):1;last=t;
     ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+    if(md==='newyear'&&!rm.matches&&t>nextAutoFw&&w>0){
+      const dark=isDark(),pals=dark?[['#F7D98A','#FFF2C6','#F29AA8','#8CC4FF'],['#FFD57E','#B5B9FF','#FF9EB5']]:[['#D48C18','#F0B238','#D44C6A','#4D82DC']];
+      const fxX=w*(Math.random()<0.5?0.08+Math.random()*0.22:0.70+Math.random()*0.22),fxY=58+Math.random()*120;
+      burstAt(fxX,fxY,pals,36,'rgba(236,182,84,.42)');
+      nextAutoFw=t+4000+Math.random()*2400;
+    }
     const breeze=Math.sin(t*0.00024)*0.34+Math.sin(t*0.00063)*0.16;
     mvx*=0.9;mvy*=0.9;
     for(let i=flakes.length-1;i>=0;i--){
       const f=flakes[i];
       const dxm=f.x-mx,dym=f.y-my,d2=dxm*dxm+dym*dym;
-      if(d2<13000&&d2>4){const k=(1-d2/13000)*0.16*f.z,inv=1/Math.sqrt(d2);f.dx+=(dxm*inv*1.2+mvx*0.08)*k;f.dy+=(dym*inv*0.6+mvy*0.05)*k}
+      if(d2<13500&&d2>4){const k=(1-d2/13500)*0.17*f.z,inv=1/Math.sqrt(d2);f.dx+=(dxm*inv*1.2+mvx*0.08)*k;f.dy+=(dym*inv*0.6+mvy*0.05)*k}
       f.dx*=0.95;f.dy*=0.95;
-      f.x+=(f.vx+breeze*f.z+Math.sin(t*f.fq+f.ph)*f.sw+f.dx)*dt;
-      f.y+=(f.vy+f.dy)*dt;
+      const sway=Math.sin(t*f.fq+f.ph)*f.sw;
+      f.x+=(f.vx+(f.mode==='fall'?breeze*f.z:0)+sway+f.dx)*dt;
+      f.y+=(f.vy+(f.mode==='wander'?Math.cos(t*f.fq*0.85+f.ph)*0.32:0)+f.dy)*dt;
       f.ang+=f.spin*dt;
-      const pad=f.sz+20;
-      if(f.y>h+pad){if(f.temp){flakes.splice(i,1);continue}Object.assign(f,spawnSnow(false));f.y=-pad}
-      else if(f.x>w+pad){if(f.temp){flakes.splice(i,1);continue}f.x=-pad}
-      else if(f.x<-pad){if(f.temp){flakes.splice(i,1);continue}f.x=w+pad}
+      const pad=f.sz+24;
+      if(f.mode==='rise'){
+        if(f.y<-pad){Object.assign(f,spawnAmbient(false));f.y=h+pad}
+        else if(f.x>w+pad)f.x=-pad;else if(f.x<-pad)f.x=w+pad;
+      }else if(f.mode==='wander'){
+        if(f.y>h+pad)f.y=-pad;else if(f.y<-pad)f.y=h+pad;
+        if(f.x>w+pad)f.x=-pad;else if(f.x<-pad)f.x=w+pad;
+      }else{
+        if(f.y>h+pad){if(f.temp){flakes.splice(i,1);continue}Object.assign(f,spawnAmbient(false));f.y=-pad}
+        else if(f.x>w+pad){if(f.temp){flakes.splice(i,1);continue}f.x=-pad}
+        else if(f.x<-pad){if(f.temp){flakes.splice(i,1);continue}f.x=w+pad}
+      }
       const sp=sprites[f.kind];if(!sp)continue;
-      ctx.globalAlpha=f.op;
-      if(f.flip||f.kind<2){
+      ctx.globalAlpha=f.mode==='wander'?f.op*(0.32+0.68*(0.5+0.5*Math.sin(t*0.003+f.ph))):f.op;
+      if(f.flip||f.spin){
         ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.ang);
-        if(f.flip)ctx.scale(1,0.3+0.7*Math.abs(Math.sin(t*f.flip+f.ph)));
+        if(f.flip)ctx.scale(1,0.32+0.68*Math.abs(Math.sin(t*f.flip+f.ph)));
         ctx.drawImage(sp,-f.sz/2,-f.sz/2,f.sz,f.sz);ctx.restore();
       }else ctx.drawImage(sp,f.x-f.sz/2,f.y-f.sz/2,f.sz,f.sz);
     }
     for(let i=rings.length-1;i>=0;i--){
       const rg=rings[i];rg.life+=dt;if(rg.life>=rg.max){rings.splice(i,1);continue}
       const p=rg.life/rg.max,rNow=rg.r+(rg.maxR-rg.r)*(1-Math.pow(1-p,2.4));
-      ctx.globalAlpha=(1-p)*0.7;ctx.strokeStyle=rg.col;ctx.lineWidth=1.8*(1-p)+0.4;
+      ctx.globalAlpha=(1-p)*0.72;ctx.strokeStyle=rg.col;ctx.lineWidth=1.9*(1-p)+0.4;
       ctx.beginPath();ctx.arc(rg.x,rg.y,rNow,0,Math.PI*2);ctx.stroke();
     }
     ctx.lineCap='round';
@@ -2467,14 +2776,14 @@ const Snow=(()=>{
         const drag=Math.pow(0.952,dt);p.vx*=drag;p.vy=p.vy*drag+0.055*dt;
         p.x+=p.vx*dt;p.y+=p.vy*dt;
         const k=1-p.life/p.max;
-        ctx.globalAlpha=k*(0.74+0.26*Math.sin(p.life*0.5+p.tw));
-        ctx.strokeStyle=p.col;ctx.lineWidth=p.lw*k+0.45;
+        ctx.globalAlpha=k*(0.75+0.25*Math.sin(p.life*0.5+p.tw));
+        ctx.strokeStyle=p.col;ctx.lineWidth=p.lw*k+0.48;
         ctx.beginPath();ctx.moveTo(p.px,p.py);ctx.lineTo(p.x,p.y);ctx.stroke();
       }
       if(!alive)bursts.splice(b,1);
     }
     ctx.globalAlpha=1;
-    if(flakes.length||bursts.length||rings.length)raf=requestAnimationFrame(tick);
+    if(flakes.length||bursts.length||rings.length||md==='newyear')raf=requestAnimationFrame(tick);
     else raf=0;
   }
 
@@ -2492,7 +2801,7 @@ const Snow=(()=>{
     else{if(raf){cancelAnimationFrame(raf);raf=0}curFx='off';flakes=[];bursts=[];rings=[];if(ctx&&w)ctx.clearRect(0,0,cv.width,cv.height)}
   }
 
-  /* ---- Interactive ornament listeners (garland bulbs, palace lanterns, sakura bough, wind chime, peeking cat) ---- */
+  /* ---- Interactive ornament listeners (garland bulbs, palace lanterns, bells, sakura bough, wind chime, peeking cat) ---- */
   addEventListener('resize',()=>{if(active())resize()},{passive:true});
   addEventListener('scroll',()=>{if(mode()==='halloween')layout()},{passive:true});
   addEventListener('pointermove',e=>{
@@ -2501,44 +2810,47 @@ const Snow=(()=>{
     if(md==='xmas'){
       const host=document.getElementById('fx-garland'),svg=host&&host.querySelector('svg');
       if(svg){const r=svg.getBoundingClientRect();
-        if(e.clientY>=r.top-8&&e.clientY<=r.bottom+10&&r.width>0){
+        if(e.clientY>=r.top-10&&e.clientY<=r.bottom+12&&r.width>0){
           const lx=((e.clientX-r.left)/r.width)*1120;let hit=false;
-          for(const b of BULBS){if(Math.abs(b.x-lx)<26){b.vel+=(b.x<lx?-0.14:0.14)+mvx*0.008;b.glow=0.95;hit=true}}
+          for(const b of BULBS){if(Math.abs(b.x-lx)<28){b.vel+=(b.x<lx?-0.15:0.15)+mvx*0.009;b.glow=1;hit=true}}
           if(hit&&!bulbRaf)bulbRaf=requestAnimationFrame(stepBulbs);
         }
       }
     }else if(md==='halloween'){
       const spot=document.getElementById('fx-lantern-spot'),dark=isDark();
-      if(spot)spot.style.background=`radial-gradient(250px circle at ${e.clientX}px ${e.clientY}px, ${dark?'rgba(244,158,72,.15), rgba(154,104,235,.06) 55%':'rgba(244,162,72,.11)'}, transparent 78%)`;
+      if(spot)spot.style.background=`radial-gradient(290px circle at ${e.clientX}px ${e.clientY}px, ${dark?'rgba(248,158,64,.20), rgba(154,104,238,.08) 56%':'rgba(246,154,56,.16), rgba(150,96,232,.05) 56%'}, transparent 80%)`;
       const cat=document.getElementById('fx-cat-slot');
       if(cat&&cat.style.display!=='none'){
-        const cr=cat.getBoundingClientRect(),cx=cr.left+27,cy=cr.top+20,dist=Math.hypot(e.clientX-cx,e.clientY-cy);
+        const cr=cat.getBoundingClientRect(),cx=cr.left+34,cy=cr.top+24,dist=Math.hypot(e.clientX-cx,e.clientY-cy);
         const now=performance.now();
-        if(dist<92){cat.classList.add('duck');duckUntil=now+1600}
+        if(dist<98){cat.classList.add('duck');duckUntil=now+1600}
         else if(now>duckUntil)cat.classList.remove('duck');
-        const dx=Math.max(-1.6,Math.min(1.6,(e.clientX-cx)/55)),dy=Math.max(-1.1,Math.min(1.1,(e.clientY-cy)/55));
+        const dx=Math.max(-2.1,Math.min(2.1,(e.clientX-cx)/50)),dy=Math.max(-1.4,Math.min(1.4,(e.clientY-cy)/50));
         const pl=document.getElementById('fx-pupil-l'),pr=document.getElementById('fx-pupil-r');
-        if(pl&&pr){pl.setAttribute('cx',(20+dx).toFixed(2));pl.setAttribute('cy',(23.5+dy).toFixed(2));pr.setAttribute('cx',(34+dx).toFixed(2));pr.setAttribute('cy',(23.5+dy).toFixed(2))}
-        if(now>blinkT){blinkT=now+3600+Math.random()*2800;const eyes=document.getElementById('fx-cat-eyes');
-          if(eyes&&Motion.ok())eyes.animate([{transform:'scaleY(1)'},{transform:'scaleY(.1)'},{transform:'scaleY(1)'}],{duration:180, transformOrigin:'27px 23.5px'})}
+        if(pl&&pr){pl.setAttribute('cx',(25.5+dx).toFixed(2));pl.setAttribute('cy',(28.5+dy).toFixed(2));pr.setAttribute('cx',(42.5+dx).toFixed(2));pr.setAttribute('cy',(28.5+dy).toFixed(2))}
+        if(now>blinkT){blinkT=now+3400+Math.random()*2800;const eyes=document.getElementById('fx-cat-eyes');
+          if(eyes&&Motion.ok())eyes.animate([{transform:'scaleY(1)'},{transform:'scaleY(.1)'},{transform:'scaleY(1)'}],{duration:180,transformOrigin:'34px 28.5px'})}
       }
     }
   },{passive:true});
   document.addEventListener('pointerover',e=>{
     const hit=e.target.closest&&e.target.closest('[data-fx-hit]');if(!hit)return;
     const kind=hit.dataset.fxHit;
-    if(kind==='lantern')swingEl(hit,13);
-    else if(kind==='chime')swingEl(hit,10);
-    else if(kind==='sakura'){swingEl(hit,3.2);dropSakura(e.clientX,e.clientY,4)}
+    if(kind==='lantern')swingEl(hit,14);
+    else if(kind==='bell'||kind==='star')swingEl(hit,12);
+    else if(kind==='chime')swingEl(hit,11);
+    else if(kind==='sakura'){swingEl(hit,3.5);dropSakura(e.clientX,e.clientY,5)}
   });
   document.addEventListener('click',e=>{
     const hit=e.target.closest&&e.target.closest('[data-fx-hit]');if(!hit)return;
-    const kind=hit.dataset.fxHit;
-    if(kind==='lantern'){swingEl(hit,16);const r=hit.getBoundingClientRect();burstAt(r.left+r.width/2,r.bottom-8,[['#C93B2E','#E6AE3E','#FFF1B2']],18)}
-    else if(kind==='chime'){swingEl(hit,14);const r=hit.getBoundingClientRect();rings.push({x:r.left+r.width/2,y:r.top+24,r:4,maxR:34,life:0,max:30,col:'rgba(88,184,142,.5)'});ensureCanvas();wake()}
-    else if(kind==='sakura'){swingEl(hit,5);dropSakura(e.clientX,e.clientY,8)}
+    const kind=hit.dataset.fxHit,r=hit.getBoundingClientRect();
+    if(kind==='lantern'){swingEl(hit,18);burstAt(r.left+r.width/2,r.bottom-6,[['#C93B2E','#E6AE3E','#FFF1B2']],22,'rgba(201,59,46,.42)')}
+    else if(kind==='bell'){swingEl(hit,18);burstAt(r.left+r.width/2,r.bottom-8,[['#FAD062','#FFFFFF','#6FD89C','#F45B55']],24,'rgba(242,190,66,.45)');toast('🔔 叮铃铃～圣诞快乐！')}
+    else if(kind==='star'){swingEl(hit,16);burstAt(r.left+r.width/2,r.bottom-4,[['#F4C458','#FFF0B5','#888FF2']],18)}
+    else if(kind==='chime'){swingEl(hit,15);rings.push({x:r.left+r.width/2,y:r.top+26,r:4,maxR:38,life:0,max:32,col:'rgba(76,186,138,.55)'});ensureCanvas();wake()}
+    else if(kind==='sakura'){swingEl(hit,5.5);dropSakura(e.clientX,e.clientY,10)}
   });
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&active()&&(flakes.length||bursts.length||rings.length)&&!raf){last=0;raf=requestAnimationFrame(tick)}});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&active()&&(flakes.length||bursts.length||rings.length||mode()==='newyear')&&!raf){last=0;raf=requestAnimationFrame(tick)}});
   if(dm.addEventListener){dm.addEventListener('change',()=>{buildSprites();paintDecor()});rm.addEventListener('change',sync)}
   return {active,mode,sync,xmas,label,defaultFx,nextFx,celebrate,tapSeal,tapPlaque,tapMoon,layout,retheme:()=>{if(w)buildSprites();paintDecor()}};
 })();
